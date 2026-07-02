@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Triangle Hotel | ትሪያንግል ሆቴል - Premium Accommodations</title>
+    <title>Triangle Hotel | ትሪያንግል ሆቴል</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -12,6 +12,7 @@
 </head>
 <body class="bg-[#0f172a] text-slate-200 antialiased selection:bg-amber-500 selection:text-slate-900">
 
+    <!-- Multilingual Navigation Header -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0f172a]/80 border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <div class="flex flex-col">
@@ -19,226 +20,257 @@
                 <span class="text-xs text-amber-500 font-medium tracking-widest uppercase">ትሪያንግል ሆቴል</span>
             </div>
             
-            <div class="hidden md:flex items-center space-x-1 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800 text-xs font-semibold">
-                <button class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 transition">English</button>
-                <button class="px-3 py-1.5 rounded-lg hover:text-white transition">አማርኛ</button>
-                <button class="px-3 py-1.5 rounded-lg hover:text-white transition">Afaan Oromoo</button>
-                <button class="px-3 py-1.5 rounded-lg hover:text-white transition">中文</button>
+            <!-- Six-Language Selector Rail -->
+            <div class="hidden lg:flex items-center space-x-1 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800 text-xs font-semibold">
+                <button onclick="setLanguage('en')" id="lang-en" class="px-3 py-1.5 rounded-lg transition bg-amber-500 text-slate-950">English</button>
+                <button onclick="setLanguage('am')" id="lang-am" class="px-3 py-1.5 rounded-lg transition hover:text-white">አማርኛ</button>
+                <button onclick="setLanguage('so')" id="lang-so" class="px-3 py-1.5 rounded-lg transition hover:text-white">Soomaali</button>
+                <button onclick="setLanguage('ar')" id="lang-ar" class="px-3 py-1.5 rounded-lg transition hover:text-white">العربية</button>
+                <button onclick="setLanguage('fr')" id="lang-fr" class="px-3 py-1.5 rounded-lg transition hover:text-white">Français</button>
+                <button onclick="setLanguage('zh')" id="lang-zh" class="px-3 py-1.5 rounded-lg transition hover:text-white">中文</button>
+            </div>
+
+            <!-- Responsive Mobile Selector Fallback Dropdown -->
+            <div class="lg:hidden">
+                <select onchange="setLanguage(this.value)" class="bg-slate-900 border border-slate-800 text-white rounded-lg px-2 py-1.5 text-xs font-semibold">
+                    <option value="en">English</option>
+                    <option value="am">አማርኛ</option>
+                    <option value="so">Soomaali</option>
+                    <option value="ar">العربية</option>
+                    <option value="fr">Français</option>
+                    <option value="zh">中文</option>
+                </select>
             </div>
 
             <div>
-                <a href="tel:0251122193" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition text-sm">
+                <a href="tel:0251122193" data-i18n="callReception" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition text-sm">
                     Call Reception
                 </a>
             </div>
         </div>
     </header>
 
-    <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden border-b border-slate-800">
+    <!-- Hero / Main Building Section -->
+    <section class="relative min-h-[80vh] flex items-center justify-center overflow-hidden border-b border-slate-800">
         <div class="absolute inset-0 z-0">
-            <img src="B1.png" alt="Triangle Hotel Main Building" class="w-full h-full object-cover opacity-35 scale-105 transition-transform duration-1000">
+            <img src="B1.png" alt="Triangle Hotel Main Building" class="w-full h-full object-cover opacity-35 scale-105">
             <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/60 to-transparent"></div>
         </div>
         
         <div class="relative z-10 max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 mb-6">
+            <span data-i18n="heroBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 mb-6">
                 Premium Accommodations & Leisure
             </span>
-            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-none mb-6">
-                Modern Elegance & <br><span class="text-amber-500">Exquisite Architecture</span>
+            <h1 data-i18n="heroTitle" class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                Modern Elegance & Exquisite Architecture
             </h1>
-            <p class="text-lg text-slate-400 max-w-2xl mx-auto mb-10">
+            <p data-i18n="heroDesc" class="text-lg text-slate-400 max-w-2xl mx-auto mb-10">
                 Experience the landmark striking design of our multi-story complex. Fully secure parameters ensuring maximum safety, premium hospitality, and absolute peace of mind.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#showcase" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-medium border border-slate-700 transition">
+                <a href="#showcase" data-i18n="exploreBtn" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-medium border border-slate-700 transition">
                     Explore Property
                 </a>
-                <a href="tel:0251122193" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl transition shadow-lg shadow-amber-500/10">
+                <a href="tel:0251122193" data-i18n="bookBtn" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl transition shadow-lg shadow-amber-500/10">
                     Book Stay Now
                 </a>
             </div>
         </div>
     </section>
 
+    <!-- Property Showcase Grid -->
     <main id="showcase" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-3xl font-bold text-white tracking-tight sm:text-4xl">Property Portfolio</h2>
-            <p class="mt-4 text-slate-400">Every space configured intentionally for business travelers, families, and international leisure guests.</p>
+            <h2 data-i18n="portfolioTitle" class="text-3xl font-bold text-white tracking-tight sm:text-4xl">Property Portfolio</h2>
+            <p data-i18n="portfolioSub" class="mt-4 text-slate-400">Every space configured intentionally for business travelers, families, and international leisure guests.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             
+            <!-- Card 1: Front Gate -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B1.png" alt="Grand Front Gate Entryway" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B1.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Security & Arrival</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Grand Front Gate Entryway</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Highly secure, beautifully managed front gate perimeters ensuring maximum safety and unparalleled peace of mind from the moment you arrive.</p>
+                    <span data-i18n="c1Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Security & Arrival</span>
+                    <h3 data-i18n="c1Title" class="text-xl font-bold text-white mt-2">Grand Front Gate Entryway</h3>
+                    <p data-i18n="c1Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Highly secure, beautifully managed front gate perimeters ensuring maximum safety and unparalleled peace of mind from the moment you arrive.</p>
                 </div>
             </div>
 
+            <!-- Card 2: Executive Sweet Rooms -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
                 <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B6.png" alt="Executive Sweet Rooms" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute top-3 right-3 bg-slate-950/80 text-white text-xs px-2.5 py-1 rounded-md font-medium backdrop-blur-sm border border-slate-800">65 M² Space</div>
+                    <img src="B6.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
                     <div class="flex justify-between items-center">
-                        <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Luxury Lodging</span>
-                        <span class="text-xs text-slate-400 font-medium">King Bed</span>
+                        <span data-i18n="c2Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Luxury Lodging</span>
+                        <span data-i18n="c2Meta" class="text-xs text-slate-400 font-medium">65 M² / King Bed</span>
                     </div>
-                    <h3 class="text-xl font-bold text-white mt-2">Executive Sweet Rooms</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">A perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.</p>
+                    <h3 data-i18n="c2Title" class="text-xl font-bold text-white mt-2">Executive Sweet Rooms</h3>
+                    <p data-i18n="c2Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">A perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.</p>
                 </div>
             </div>
 
+            <!-- Card 3: Standard Room / Sunshine Vista -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B2.png" alt="Normal Room & Sunshine Vista" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B2.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Accommodations</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Sunshine Vista & Standard Rooms</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Wake up refreshed to dynamic, beautiful natural illumination. Enjoy breathtaking morning sunshine views directly from our crisp, immaculate guest suites.</p>
+                    <span data-i18n="c3Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Accommodations</span>
+                    <h3 data-i18n="c3Title" class="text-xl font-bold text-white mt-2">Sunshine Vista Rooms</h3>
+                    <p data-i18n="c3Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Wake up refreshed to dynamic, beautiful natural illumination. Enjoy breathtaking morning sunshine views directly from our crisp, immaculate guest suites.</p>
                 </div>
             </div>
 
+            <!-- Card 4: Restaurant -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B7.png" alt="Triangle Hotel Restaurant" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B7.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Culinary</span>
-                    <h3 class="text-xl font-bold text-white mt-2">The Restaurant Lounge</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">An upscale, beautifully styled setting optimized for refreshing drinks, professional networking lunches, and vibrant community conversations.</p>
+                    <span data-i18n="c4Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Culinary</span>
+                    <h3 data-i18n="c4Title" class="text-xl font-bold text-white mt-2">The Restaurant Lounge</h3>
+                    <p data-i18n="c4Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">An upscale, beautifully styled setting optimized for refreshing drinks, professional networking lunches, and vibrant community conversations.</p>
                 </div>
             </div>
 
+            <!-- Card 5: Meeting Hall -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B4.png" alt="Wedding and Meeting Hall" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B4.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Events & Conferences</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Wedding & Meeting Hall</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">A grand, highly versatile multi-property architecture configuration perfect for executive corporate workshops, elegant galas, and weddings.</p>
+                    <span data-i18n="c5Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Events & Conferences</span>
+                    <h3 data-i18n="c5Title" class="text-xl font-bold text-white mt-2">Wedding & Meeting Hall</h3>
+                    <p data-i18n="c5Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">A grand, highly versatile multi-property architecture configuration perfect for executive corporate workshops, elegant galas, and weddings.</p>
                 </div>
             </div>
 
+            <!-- Card 6: Kids Pool -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B11.png" alt="Kids Swimming Pool" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B11.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Family Leisure</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Dedicated Kids Pool</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Safe, shallow, and pristine swimming environments specifically built for families to enjoy weekend sun with absolute convenience.</p>
+                    <span data-i18n="c6Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Family Leisure</span>
+                    <h3 data-i18n="c6Title" class="text-xl font-bold text-white mt-2">Dedicated Kids Pool</h3>
+                    <p data-i18n="c6Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Safe, shallow, and pristine swimming environments specifically built for families to enjoy weekend sun with absolute convenience.</p>
                 </div>
             </div>
 
+            <!-- Card 7: Coffee Ceremony -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B9.png" alt="Ethiopian Coffee Ceremony" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B9.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Culture</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Authentic Coffee Ceremony</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Experience the true rich heritage of Ethiopian hospitality with our daily, beautifully curated traditional coffee roasting ritual.</p>
+                    <span data-i18n="c7Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Culture</span>
+                    <h3 data-i18n="c7Title" class="text-xl font-bold text-white mt-2">Authentic Coffee Ceremony</h3>
+                    <p data-i18n="c7Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Experience the true rich heritage of Ethiopian hospitality with our daily, beautifully curated traditional coffee roasting ritual.</p>
                 </div>
             </div>
 
+            <!-- Card 8: Pool Side Escape -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
                 <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B10.png" alt="Pool Side Layout" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute bottom-3 left-3 bg-slate-950/80 text-[10px] text-amber-400 px-2 py-0.5 rounded border border-slate-800">Includes Asset B3</div>
+                    <!-- Clean image overlay container: internal asset tags stripped cleanly -->
+                    <img src="B10.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Recreation</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Serene Pool Side Escape</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">An ideal and affordable urban oasis configured with lounging decks, clean crystal waters, and quick-access poolside catering options.</p>
+                    <span data-i18n="c8Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Recreation</span>
+                    <h3 data-i18n="c8Title" class="text-xl font-bold text-white mt-2">Serene Pool Side Escape</h3>
+                    <p data-i18n="c8Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">An ideal and affordable urban oasis configured with lounging decks, clean crystal waters, and quick-access poolside catering options.</p>
                 </div>
             </div>
 
+            <!-- Card 9: Secure Parking -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
                 <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B5.png" alt="Hotel Parking Facility" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute bottom-3 left-3 bg-slate-950/80 text-[10px] text-amber-400 px-2 py-0.5 rounded border border-slate-800">Includes Asset B12</div>
+                    <!-- Clean image overlay container: internal asset tags stripped cleanly -->
+                    <img src="B5.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Convenience</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Secure On-Site Parking</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Ample, tightly guarded, and intelligently tracked spaces to facilitate high-capacity arrivals for both overnight guests and large functions.</p>
+                    <span data-i18n="c9Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Convenience</span>
+                    <h3 data-i18n="c9Title" class="text-xl font-bold text-white mt-2">Secure On-Site Parking</h3>
+                    <p data-i18n="c9Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Ample, tightly guarded, and intelligently tracked spaces to facilitate high-capacity arrivals for both overnight guests and large functions.</p>
                 </div>
             </div>
 
+            <!-- Card 10: Pool Side View -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B8.png" alt="Scenic Pool Side View" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B8.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Vistas</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Scenic Pool Side View</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Bask in the open, refreshing design aesthetics. Our upper terrace layout offers an ideal viewpoint overlooking the clean waters.</p>
+                    <span data-i18n="c10Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Vistas</span>
+                    <h3 data-i18n="c10Title" class="text-xl font-bold text-white mt-2">Scenic Pool Side View</h3>
+                    <p data-i18n="c10Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Bask in the open, refreshing design aesthetics. Our upper terrace layout offers an ideal viewpoint overlooking the clean waters.</p>
                 </div>
             </div>
 
+            <!-- Card 11: International Guests -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B14.png" alt="Foreigner Moment in Hotel" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B14.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Community</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Global Guest Moments</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">The preferred destination for regional corporate retreats, international tourists, and cross-border business delegates.</p>
+                    <span data-i18n="c11Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Community</span>
+                    <h3 data-i18n="c11Title" class="text-xl font-bold text-white mt-2">Global Guest Moments</h3>
+                    <p data-i18n="c11Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">The preferred destination for regional corporate retreats, international tourists, and cross-border business delegates.</p>
                 </div>
             </div>
 
+            <!-- Card 12: Dining Excellence -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
-                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <img src="B13.png" alt="Gourmet Food Selections" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                    <img src="B13.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
-                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Gastronomy</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Artisanal & Gourmet Cuisine</h3>
-                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Our world-class culinary venue serves everything from crisp, authentic artisanal pizzas to exquisite gourmet delicacies daily.</p>
+                    <span data-i18n="c12Badge" class="text-xs font-bold uppercase text-amber-500 tracking-wider">Gastronomy</span>
+                    <h3 data-i18n="c12Title" class="text-xl font-bold text-white mt-2">Artisanal & Gourmet Cuisine</h3>
+                    <p data-i18n="c12Desc" class="mt-2 text-sm text-slate-400 leading-relaxed">Our world-class culinary venue serves everything from crisp, authentic artisanal pizzas to exquisite gourmet delicacies daily.</p>
                 </div>
             </div>
 
         </div>
     </main>
 
+    <!-- Unified Contact Call-To-Action Block -->
     <section class="bg-slate-900 border-t border-slate-800 py-20">
         <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
-            <h2 class="text-2xl sm:text-4xl font-bold text-white tracking-tight">Planning an Event or a Relaxing Stay?</h2>
-            <p class="mt-4 text-slate-400 max-w-xl mx-auto">Get in touch directly with our direct booking counter. Instant reservation support and customized corporate packages available.</p>
+            <h2 data-i18n="ctaTitle" class="text-2xl sm:text-4xl font-bold text-white tracking-tight">Planning an Event or a Relaxing Stay?</h2>
+            <p data-i18n="ctaDesc" class="mt-4 text-slate-400 max-w-xl mx-auto">Get in touch directly with our direct booking counter. Instant reservation support and customized corporate packages available.</p>
             <div class="mt-8 inline-flex flex-col sm:flex-row items-center gap-4 bg-[#0f172a] p-4 rounded-2xl border border-slate-800">
                 <div class="text-left px-4">
-                    <span class="block text-[10px] uppercase tracking-widest font-bold text-slate-500">Direct Inquiries</span>
+                    <span data-i18n="ctaSub" class="block text-[10px] uppercase tracking-widest font-bold text-slate-500">Direct Inquiries</span>
                     <span class="text-xl font-bold text-amber-500">025 112 2193</span>
                 </div>
-                <a href="tel:0251122193" class="w-full sm:w-auto px-6 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl transition text-center whitespace-nowrap">
+                <a href="tel:0251122193" data-i18n="ctaCallBtn" class="w-full sm:w-auto px-6 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl transition text-center whitespace-nowrap">
                     Call Reception Desk
                 </a>
             </div>
         </div>
     </section>
 
+    <!-- Professional Footer -->
     <footer class="border-t border-slate-800/60 bg-[#0f172a] py-8 text-xs text-slate-500">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
             <div>
-                <p>&copy; 2026 Triangle Hotel. All Rights Reserved. Premium 4-Star Accommodations.</p>
+                <p data-i18n="footerCopy">&copy; 2026 Triangle Hotel. All Rights Reserved. Premium 4-Star Accommodations.</p>
             </div>
             <div class="flex space-x-6">
-                <span class="hover:text-slate-400">High-Speed Wi-Fi Zone</span>
-                <span class="hover:text-slate-400">Premium Lounge Bar</span>
-                <span class="hover:text-slate-400">24/7 Front Desk</span>
+                <span data-i18n="f1">High-Speed Wi-Fi Zone</span>
+                <span data-i18n="f2">Premium Lounge Bar</span>
+                <span data-i18n="f3">24/7 Front Desk</span>
             </div>
         </div>
     </footer>
 
+    <!-- Interactive Fixed Click-to-Call Floating Badge -->
     <div class="fixed bottom-6 right-6 z-50">
         <a href="tel:0251122193" class="flex items-center gap-3 bg-slate-900 border border-slate-800 hover:border-amber-500/50 p-3 pr-5 rounded-full shadow-2xl transition group backdrop-blur-md">
             <span class="relative flex h-3 w-3 ml-2">
@@ -246,11 +278,167 @@
                 <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
             </span>
             <div class="text-left">
-                <span class="block text-[9px] uppercase tracking-wider text-slate-400 font-bold">Contact Reception</span>
+                <span data-i18n="floatBadge" class="block text-[9px] uppercase tracking-wider text-slate-400 font-bold">Contact Reception</span>
                 <span class="text-xs font-bold text-white group-hover:text-amber-400 transition">025 112 2193</span>
             </div>
         </a>
     </div>
 
+    <!-- Translation Core Optimization Script -->
+    <script>
+        const translations = {
+            en: {
+                callReception: "Call Reception", heroBadge: "Premium Accommodations & Leisure",
+                heroTitle: "Modern Elegance & Exquisite Architecture", heroDesc: "Experience the landmark striking design of our multi-story complex. Fully secure parameters ensuring maximum safety, premium hospitality, and absolute peace of mind.",
+                exploreBtn: "Explore Property", bookBtn: "Book Stay Now", portfolioTitle: "Property Portfolio", portfolioSub: "Every space configured intentionally for business travelers, families, and international leisure guests.",
+                c1Badge: "Security & Arrival", c1Title: "Grand Front Gate Entryway", c1Desc: "Highly secure, beautifully managed front gate perimeters ensuring maximum safety and unparalleled peace of mind from the moment you arrive.",
+                c2Badge: "Luxury Lodging", c2Meta: "65 M² / King Bed", c2Title: "Executive Sweet Rooms", c2Desc: "A perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.",
+                c3Badge: "Accommodations", c3Title: "Sunshine Vista Rooms", c3Desc: "Wake up refreshed to dynamic, beautiful natural illumination. Enjoy breathtaking morning sunshine views directly from our crisp, immaculate guest suites.",
+                c4Badge: "Culinary", c4Title: "The Restaurant Lounge", c4Desc: "An upscale, beautifully styled setting optimized for refreshing drinks, professional networking lunches, and vibrant community conversations.",
+                c5Badge: "Events & Conferences", c5Title: "Wedding & Meeting Hall", c5Desc: "A grand, highly versatile multi-property architecture configuration perfect for executive corporate workshops, elegant galas, and weddings.",
+                c6Badge: "Family Leisure", c6Title: "Dedicated Kids Pool", c6Desc: "Safe, shallow, and pristine swimming environments specifically built for families to enjoy weekend sun with absolute convenience.",
+                c7Badge: "Culture", c7Title: "Authentic Coffee Ceremony", c7Desc: "Experience the true rich heritage of Ethiopian hospitality with our daily, beautifully curated traditional coffee roasting ritual.",
+                c8Badge: "Recreation", c8Title: "Serene Pool Side Escape", c8Desc: "An ideal and affordable urban oasis configured with lounging decks, clean crystal waters, and quick-access poolside catering options.",
+                c9Badge: "Convenience", c9Title: "Secure On-Site Parking", c9Desc: "Ample, tightly guarded, and intelligently tracked spaces to facilitate high-capacity arrivals for both overnight guests and large functions.",
+                c10Badge: "Vistas", c10Title: "Scenic Pool Side View", c10Desc: "Bask in the open, refreshing design aesthetics. Our upper terrace layout offers an ideal viewpoint overlooking the clean waters.",
+                c11Badge: "Community", c11Title: "Global Guest Moments", c11Desc: "The preferred destination for regional corporate retreats, international tourists, and cross-border business delegates.",
+                c12Badge: "Gastronomy", c12Title: "Artisanal & Gourmet Cuisine", c12Desc: "Our world-class culinary venue serves everything from crisp, authentic artisanal pizzas to exquisite gourmet delicacies daily.",
+                ctaTitle: "Planning an Event or a Relaxing Stay?", ctaDesc: "Get in touch directly with our direct booking counter. Instant reservation support and customized corporate packages available.",
+                ctaSub: "Direct Inquiries", ctaCallBtn: "Call Reception Desk", floatBadge: "Contact Reception",
+                footerCopy: "© 2026 Triangle Hotel. All Rights Reserved. Premium 4-Star Accommodations.", f1: "High-Speed Wi-Fi Zone", f2: "Premium Lounge Bar", f3: "24/7 Front Desk"
+            },
+            am: {
+                callReception: "ሪሴፕሽን ይደውሉ", heroBadge: "ፕሪሚየም ማረፊያ እና መዝናኛ",
+                heroTitle: "ዘመናዊ ውበት እና አስደናቂ አርክቴክቸር", heroDesc: "የመልከ-ብዙ ፎቅ ህንፃችንን አስደናቂ ንድፍ ይመልከቱ። ፍጹም አስተማማኝ ጥበቃ፣ ከፍተኛ እንግዳ ተቀባይነት እና ሙሉ የአእምሮ ሰላም ማረጋገጫ።",
+                exploreBtn: "ሆቴሉን ይቃኙ", bookBtn: "አሁንኑ ቦታ ይያዙ", portfolioTitle: "የሆቴሉ መገለጫዎች", portfolioSub: "እያንዳንዱ ክፍል ለንግድ ተጓዦች፣ ለቤተሰቦች እና ለአለም አቀፍ እንግዶች ታስቦ የተዘጋጀ ነው።",
+                c1Badge: "ደህንነት እና መግቢያ", c1Title: "ታላቁ የፊት በር መግቢያ", c1Desc: "ከደረሱበት ቅጽበት ጀምሮ ከፍተኛ ደህንነትን እና ወደር የለሽ የአእምሮ ሰላምን የሚያረጋግጥ በጥንቃቄ የሚመራ የፊት በር።",
+                c2Badge: "የቅንጦት ማረፊያ", c2Meta: "65 ካሬ ሜትር / ኪንግ ቤድ", c2Title: "ኤግዚኪውቲቭ ስዊት ክፍሎች", c2Desc: "ምቹ የንግድ የሥራ ቦታዎችን ከጸጥተኛ እና አስደናቂ የቅንጦት አቀማመጦች እንዲሁም ምቹ አልጋዎች ጋር ፍጹም ያገናኘ።",
+                c3Badge: "ማረፊያዎች", c3Title: "ሳንሻይን ቪስታ ክፍሎች", c3Desc: "በሚያምር የተፈጥሮ ብርሃን ተደስተው ይንቁ። ከንጹህ እና እንከን የለሽ የእንግዳ ማረፊያ ክፍሎቻችን አስደናቂ የጠዋት የፀሐይ ብርሃንን ይደሰቱ።",
+                c4Badge: "የምግብ ዝግጅት", c4Title: "ሬስቶራንት እና ላውንጅ", c4Desc: "ለሚያድሱ መጠጦች፣ ለሙያዊ የሥራ ምሳዎች እና ለደመቁ ውይይቶች ተስማሚ የሆነ ውብ አቀማመጥ።",
+                c5Badge: "ክስተቶች እና ስብሰባዎች", c5Title: "የሰርግ እና የስብሰባ አዳራሽ", c5Desc: "ለድርጅታዊ አውደ ጥናቶች፣ ለታላላቅ ድግሶች እና ለሰርግ በዓላት ፍጹም የሆነ ሰፊ አዳራሽ።",
+                c6Badge: "የቤተሰብ መዝናኛ", c6Title: "ለህጻናት የተዘጋጀ ዋና ገንዳ", c6Desc: "ቤተሰቦች ቅዳሜና እሁድን በሙሉ ምቾት እንዲያሳልፉ ተብሎ የተሰራ አስተማማኝ እና ንጹህ የዋና ገንዳ።",
+                c7Badge: "ባህል", c7Title: "ባህላዊ የቡና ሥነ-ሥርዓት", c7Desc: "በየቀኑ በሚዘጋጀው ውብ ባህላዊ የቡና ማቅረብ ሥነ-ሥርዓታችን እውነተኛውን የኢትዮጵያ እንግዳ ተቀባይነት ያጣጥሙ።",
+                c8Badge: "መዝናኛ", c8Title: "ጸጥተኛ የዋና ገንዳ ዳርቻ ማረፊያ", c8Desc: "የመዝናኛ ወንበሮች፣ ንጹህ ውሃ እና ፈጣን የምግብ አገልግሎት ያካተተ ተመጣጣኝ የከተማ ውስጥ መዝናኛ።",
+                c9Badge: "ምቾት", c9Title: "አስተማማኝ የውስጥ የመኪና ማቆሚያ", c9Desc: "ለሊት እንግዶች እና ለትላልቅ ፕሮግራሞች በቂ፣ በጠበቀ ጥበቃ የሚጠበቅ እና ቁጥጥር የሚደረግበት ሰፊ ቦታ።",
+                c10Badge: "ዕይታዎች", c10Title: "አስደናቂ የዋና ገንዳ ዕይታ", c10Desc: "በክፍት እና አዲስ ዲዛይን ይደሰቱ። የላይኛው እይታችን ወደ ንጹህ የዋና ገንዳ ውሃዎች የሚመለከት ምርጥ ዕይታ ያቀርባል።",
+                c11Badge: "ማህበረሰብ", c11Title: "የአለም አቀፍ እንግዶች ጊዜያት", c11Desc: "ለቀጣናዊ የድርጅት ስብሰባዎች፣ ለአለም አቀፍ ቱሪስቶች እና ለንግድ ልዑካን ተመራጭ መዳረሻ።",
+                c12Badge: "የምግብ ጥበብ", c12Title: "ጣፋጭ እና ምርጥ ምግቦች", c12Desc: "የአለም አቀፍ ደረጃ የምግብ ማእከላችን በየቀኑ አዳዲስ ፒዛዎችን እና ምርጥ ምግቦችን ያቀርባል።",
+                ctaTitle: "ፕሮግራም ለማዘጋጀት ወይም ለማረፍ አቅደዋል?", ctaDesc: "በቀጥታ ከቦታ ማስያዣ ክፍላችን ጋር ይገናኙ። ፈጣን የቦታ ማስያዝ ድጋፍ እና ልዩ የድርጅት ጥቅሎች ይገኛሉ።",
+                ctaSub: "ቀጥታ ጥያቄዎች", ctaCallBtn: "ሪሴፕሽን ጠረጴዛ ይደውሉ", floatBadge: "ሪሴፕሽን ያግኙ",
+                footerCopy: "© 2026 ትሪያንግል ሆቴል. መብቱ በህግ የተጠበቀ ነው።", f1: "ከፍተኛ ፍጥነት ያለው ዋይፋይ", f2: "ፕሪሚየም ላውንጅ ባር", f3: "24/7 የፊት ጠረጴዛ"
+            },
+            so: {
+                callReception: "Wac Soo-dhaweynta", heroBadge: "Huteel Premium & Madadaalo",
+                heroTitle: "Xarrago Casri ah & Naqshad Cajiib ah", heroDesc: "Khibrad u yeelo naqshadda cajiibka ah ee dhismahayaga dabaqyada badan leh. Amni buuxa, martidood qaadasho heer sarre ah, iyo xasilooni maskaxeed.",
+                exploreBtn: "Baadh Huteelka", bookBtn: "Hada Qabo Jagada", portfolioTitle: "Erayada Huteelka", portfolioSub: "Boos kasta waxaa loogu talagalay si gaar ah dadka safarka ah, qoysaska, iyo martida caalamiga ah.",
+                c1Badge: "Amniga & Imaatinka", c1Title: "Ilaaladii Albaabka Wayn", c1Desc: "Albaabka hore oo aad u ammaan badan si loo xaqiijiyo badbaadada ugu sarreysa iyo xasilloonida maskaxda laga bilaabo xilliga aad timaaddo.",
+                c2Badge: "Hurdada Raaxada", c2Meta: "65 M² / Sariir King", c2Title: "Qolalka Executive Sweet", c2Desc: "Isku dheelitirnaan qumman oo ka dhexaysa goobaha shaqada ee ergonomic iyo naqshado raaxo leh oo leh gogol aad u jilicsan.",
+                c3Badge: "Hurdada", c3Title: "Qolalka Sunshine Vista", c3Desc: "Ku soo toos iftiinka dabiiciga ah ee quruxda badan. Ku raaxayso aragtida qorraxda subaxnimo si toos ah qolalkayaga nadiifka ah.",
+                c4Badge: "Cunnooyinka", c4Title: "Maqaayada & Hoolka Nasashada", c4Desc: "Goob aad u qurux badan oo loogu talagalay cabitaannada qaboojiyaha, qado ganacsi oo xirfad leh, iyo sheekaysi firfircoon.",
+                c5Badge: "Xafladaha & Shirarka", c5Title: "Hoolka Arooska & Shirarka", c5Desc: "Hool weyn oo loogu talagalay aqoon-is-weydaarsiyada shirkadaha, xafladaha quruxda badan, iyo munaasabadaha arooska.",
+                c6Badge: "Madadaalada Qoyska", c6Title: "Barkadda Carruurta ee Gaarka ah", c6Desc: "Deegaan badbaado leh oo nadiif ah oo loogu talagalay qoysaska si ay ugu raaxaystaan qorraxda dhammaadka usbuuca si sahlan.",
+                c7Badge: "Dhaqanka", c7Title: "Xafladda Bunka ee Dhaqanka", c7Desc: "Khibrad u yeelo hiddaha dhabta ah ee martigelinta Itoobiya iyada oo loo marayo xafladda bunka ee maalinlaha ah.",
+                c8Badge: "Nasashada", c8Title: "Nasashada Barkadda Agteeda", c8Desc: "Meel ku habboon oo la awoodi karo oo leh kuraasta nasashada, biyo nadiif ah, iyo adeeg cunto oo degdeg ah.",
+                c9Badge: "Habka Fudud", c9Title: "Baarkinka Baabuurta ee Amniga ah", c9Desc: "Boos ku filan oo si adag loo ilaaliyo oo loogu talagalay martida habeenkii iyo munaasabadaha waaweyn.",
+                c10Badge: "Aragtida", c10Title: "Aragtida Quruxda Badan ee Barkadda", c10Desc: "Ku raaxayso naqshadda furan. Terrace-kayaga sare wuxuu bixiyaa meel ku habboon oo laga arki karo biyaha nadiifka ah.",
+                c11Badge: "Bulshada", c11Title: "Xilliyada Martida Caalamiga ah", c11Desc: "Goobta door bidaan ee shirarka shirkadaha gobolka, dalxiisayaasha caalamiga ah, iyo ergooyinka ganacsiga.",
+                c12Badge: "Farshaxanka Cuntada", c12Title: "Cuntooyinka Gourmet-ka ah", c12Desc: "Goobta cuntada ee heerka caalami waxay u adeegtaa pizza iyo cuntooyin macaan maalin kasta.",
+                ctaTitle: "Ma qorsheynaysaa xaflad mise inaad nasato?", ctaDesc: "Si toos ah ula xiriir miiska qabsashada. Caawinaad degdeg ah iyo xirmooyin shirkadeed oo gaar ah ayaa diyaar ah.",
+                ctaSub: "Su'aalaha Tooska ah", ctaCallBtn: "Wac Miiska Soo-dhaweynta", floatBadge: "La xiriir miiska",
+                footerCopy: "© 2026 Triangle Hotel. Xuquuqda oo dhan waa dhowran yihiin.", f1: "Wi-Fi xawaarihiisu sarreeyo", f2: "Bar Lounge Premium", f3: "Miiska Hore 24/7"
+            },
+            ar: {
+                callReception: "اتصل بالاستقبال", heroBadge: "إقامة متميزة ووسائل ترفيه",
+                heroTitle: "أناقة عصرية وهندسة معمارية رائعة", heroDesc: "اختبر التصميم المذهل لمجمعنا متعدد الطوابق. حراسة أمنية مشددة تضمن أقصى درجات الأمان والراحة والهدوء التام.",
+                exploreBtn: "استكشف الفندق", bookBtn: "احجز إقامتك الآن", portfolioTitle: "ملف المنشأة", portfolioSub: "كل مساحة مصممة بعناية لرجال الأعمال والعائلات والضيوف الدوليين.",
+                c1Badge: "الأمن والوصول", c1Title: "مدخل البوابة الرئيسية الكبير", c1Desc: "بوابة أمامية آمنة للغاية تدار باحترافية تضمن أقصى درجات الأمان وراحة البال منذ لحظة وصولك.",
+                c2Badge: "إقامة فاخرة", c2Meta: "65 م² / سرير كينج", c2Title: "أجنحة تنفيذية فاخرة", c2Desc: "توازن مثالي بين مساحات العمل المريحة لرجال الأعمال والتصميمات الفاخرة الهادئة مع أسرّة فخمة.",
+                c3Badge: "أماكن الإقامة", c3Title: "غرف سانشاين فيستا", c3Desc: "استيقظ بنشاط على الإضاءة الطبيعية الديناميكية الجميلة. استمتع بإطلالات أشعة الشمس الصباحية مباشرة من أجنحتنا النظيفة.",
+                c4Badge: "المأكولات", c4Title: "صالة المطعم", c4Desc: "أجواء راقية ومصممة بشكل جميل ومثالية للمشروبات المنعشة ووجبات الغداء المهنية والمحادثات الحيوية.",
+                c5Badge: "الفعاليات والمؤتمرات", c5Title: "قاعة الأفراح والمؤتمرات", c5Desc: "تكوين معمارى واسع ومتعدد الاستخدامات مثالي لورش العمل للشركات، الحفلات الأنيقة، وحفلات الزفاف.",
+                c6Badge: "ترفيه عائلي", c6Title: "مسبح مخصص للأطفال", c6Desc: "بيئة سباحة آمنة ونظيفة مصممة خصيصًا للعائلات للاستمتاع بعطلة نهاية الأسبوع بكل راحة وسهولة.",
+                c7Badge: "الثقافة", c7Title: "حفل القهوة التقليدي الأصيل", c7Desc: "عش التجربة الحقيقية للضيافة الإثيوبية مع طقوس تحميص القهوة التقليدية اليومية المنظمة بروعة.",
+                c8Badge: "ترفيه", c8Title: "ملاذ هادئ بجانب المسبح", c8Desc: "واحة حضرية مثالية بأسعار مناسبة مجهزة بكراسي استلقاء، مياه كريستالية نقية، وخدمات طعام سريعة.",
+                c9Badge: "الراحة", c9Title: "مواقف سيارات آمنة بالموقع", c9Desc: "مساحات واسعة ومحروسة بدقة لسهولة وصول الضيوف المقيمين والفعاليات الكبيرة.",
+                c10Badge: "المناظر الطبيعية", c10Title: "إطلالة رائعة على المسبح", c10Desc: "استمتع بالتصميم المفتوح والمنعش. يوفر التراس العلوي نقطة مشاهدة مثالية تطل على المياه النظيفة.",
+                c11Badge: "المجتمع", c11Title: "لحظات الضيوف العالميين", c11Desc: "الوجهة المفضلة لاجتماعات الشركات الإقليمية، السياح الدوليين، والوفود التجارية عبر الحدود.",
+                c12Badge: "فن الطهي", c12Title: "مأكولات راقية وفواخر", c12Desc: "يقدم مطعمنا العالمي البيتزا المقرمشة والمأكولات الفاخرة يوميًا.",
+                ctaTitle: "هل تخطط لفعالية أو إقامة مريحة؟", ctaDesc: "تواصل مباشرة مع مكتب الحجز لدينا. دعم فوري للحجوزات وباقات مخصصة للشركات متوفرة الآن.",
+                ctaSub: "استفسارات مباشرة", ctaCallBtn: "اتصل بمكتب الاستقبال", floatBadge: "اتصل بالاستقبال",
+                footerCopy: "© 2026 فندق تريانجل. جميع الحقوق محفوظة. إقامة فاخرة 4 نجوم.", f1: "منطقة واي فاي سريعة", f2: "بار صالة متميز", f3: "مكتب استقبال 24/7"
+            },
+            fr: {
+                callReception: "Appeler Réception", heroBadge: "Hébergement Premium & Loisirs",
+                heroTitle: "Élégance Moderne & Architecture Exquise", heroDesc: "Découvrez le design remarquable de notre complexe multi-niveaux. Périmètres entièrement sécurisés garantissant une sécurité maximale et une tranquillité d'esprit absolue.",
+                exploreBtn: "Explorer la propriété", bookBtn: "Réserver maintenant", portfolioTitle: "Portfolio de la Propriété", portfolioSub: "Chaque espace est configuré intentionnellement pour les voyageurs d'affaires, les familles et les clients internationaux.",
+                c1Badge: "Sécurité & Arrivée", c1Title: "Grande Entrée Principale", c1Desc: "Une entrée principale hautement sécurisée et magnifiquement gérée assurant une sécurité maximale dès votre arrivée.",
+                c2Badge: "Logement de Luxe", c2Meta: "65 M² / Lit King", c2Title: "Suites Exécutives Douces", c2Desc: "Un équilibre parfait entre espaces de travail ergonomiques et agencements de luxe sereins avec une literie somptueuse.",
+                c3Badge: "Hébergements", c3Title: "Chambres Sunshine Vista", c3Desc: "Réveillez-vous avec une belle lumière naturelle. Profitez de vues imprenables sur le soleil du matin directement depuis nos suites impeccables.",
+                c4Badge: "Culinaire", c4Title: "Le Restaurant Lounge", c4Desc: "Un cadre haut de gamme optimisé pour des boissons rafraîchissantes, des déjeuners d'affaires professionnels et des conversations animées.",
+                c5Badge: "Événements & Conférences", c5Title: "Salle de Mariage & Réunion", c5Desc: "Une configuration architecturale grandiose idéale pour les ateliers d'entreprise, les galas élégants et les mariages.",
+                c6Badge: "Loisirs Familiaux", c6Title: "Piscine Dédiée aux Enfants", c6Desc: "Des environnements de baignade sûrs, peu profonds et vierges, spécifiquement conçus pour les familles le week-end.",
+                c7Badge: "Culture", c7Title: "Authentique Cérémonie du Café", c7Desc: "Découvrez le véritable héritage de l'hospitalité éthiopienne avec notre rituel quotidien de torréfaction de café traditionnel.",
+                c8Badge: "Récréation", c8Title: "Échappée Sereine au Bord de la Piscine", c8Desc: "Une oasis urbaine idéale et abordable configurée avec des terrasses de détente et une restauration rapide au bord de l'eau.",
+                c9Badge: "Commodité", c9Title: "Parking Sécurisé sur Place", c9Desc: "Des espaces vastes et étroitement gardés pour faciliter les arrivées des clients d'affaires et des grandes réceptions.",
+                c10Badge: "Vistas", c10Title: "Vue Panoramique sur la Piscine", c10Desc: "Profitez de l'esthétique du design ouvert. Notre disposition en terrasse supérieure offre un point de vue idéal sur les eaux propres.",
+                c11Badge: "Communauté", c11Title: "Moments des Invités Internationaux", c11Desc: "La destination préférée pour les retraites d'entreprise régionales, les touristes internationaux et les délégués commerciaux.",
+                c12Badge: "Gastronomie", c12Title: "Cuisine Artisanale & Gourmande", c12Desc: "Notre restaurant de classe mondiale sert quotidiennement des pizzas artisanales croustillantes et des spécialités gastronomiques.",
+                ctaTitle: "Vous planifiez un événement ou un séjour?", ctaDesc: "Contactez directement notre comptoir de réservation. Assistance immédiate et forfaits corporatifs disponibles.",
+                ctaSub: "Demandes Directes", ctaCallBtn: "Appeler le secrétariat", floatBadge: "Contacter Réception",
+                footerCopy: "© 2026 Triangle Hotel. Tous droits réservés. Hébergement de qualité.", f1: "Zone Wi-Fi haut débit", f2: "Bar-salon premium", f3: "Réception 24/7"
+            },
+            zh: {
+                callReception: "呼叫前台", heroBadge: "高端住宿与休闲",
+                heroTitle: "现代优雅与精湛建筑的完美结合", heroDesc: "体验我们多层建筑地标性的迷人设计。高度安全的周边环境，确保您的最大安全、尊贵款待与绝对的安心。",
+                exploreBtn: "探索酒店", bookBtn: "立即预订入住", portfolioTitle: "酒店专属资产", portfolioSub: "专为商务旅客、家庭及国际休闲度假游客精心配置的每个空间。",
+                c1Badge: "安全与抵达", c1Title: "宏伟的前门入口", c1Desc: "高度安全且管理完善的前门周边环境，从您抵达的那一刻起，确保提供最高级别的安全保障与无忧体验。",
+                c2Badge: "豪华下榻", c2Meta: "65 平方米 / 特大床", c2Title: "行政套房", c2Desc: "将人体工程学商务工作空间与宁静、舒适的高级豪华布局及豪华床品完美融合。",
+                c3Badge: "舒适客房", c3Title: "阳光景观房", c3Desc: "在充满活力的清晨自然光线中醒来。从我们干净利落、整洁舒适的客房中直接欣赏令人惊叹的晨曦美景。",
+                c4Badge: "餐饮体验", c4Title: "特色餐厅酒廊", c4Desc: "高雅别致的环境，专门为提供清爽饮品、专业商务午餐及充满活力的社区社交而优化设计。",
+                c5Badge: "活动与会议", c5Title: "婚礼与会议大厅", c5Desc: "宏伟多功能的建筑配置，完美契合企业高管研讨会、高雅晚宴及大型婚礼的要求。",
+                c6Badge: "家庭休闲", c6Title: "儿童专属游泳池", c6Desc: "安全、水浅且清澈的游泳环境，专为家庭打造，让您尽享周末的舒适与便利。",
+                c7Badge: "文化底蕴", c7Title: "正宗咖啡仪式", c7Desc: "通过我们每日精心筹备的传统咖啡烘焙仪式，亲身体验埃塞俄比亚热情款待的真实文化遗产。",
+                c8Badge: "休闲娱乐", c8Title: "宁静的水畔避风港", c8Desc: "一个理想且经济实惠的城市绿洲，配有休闲甲板、清澈的水质以及快捷的池畔餐饮服务。",
+                c9Badge: "便利出行", c9Title: "院内安全停车场", c9Desc: "充足、看守严密且智能追踪的车位，为过夜住客及大型活动车辆提供高容量的顺畅停放体验。",
+                c10Badge: "优美景观", c10Title: "池畔风光秀丽景观", c10Desc: "沉浸在开放清爽的设计美学中。我们的上层露台布局提供了俯瞰清澈池水的绝佳视角。",
+                c11Badge: "多元社区", c11Title: "全球宾客美好瞬间", c11Desc: "区域企业员工静修、国际游客以及跨国商务代表团的首选目的地。",
+                c12Badge: "美食艺术", c12Title: "手工与高档美食", c12Desc: "我们的世界级餐饮场所每日供应香脆的正宗手工披萨以及精致的高级饕餮美食。",
+                ctaTitle: "正在计划活动或轻松的住宿？", ctaDesc: "请直接与我们的直录预订柜台联系。提供即时客房预订支持及定制的企业套餐方案。",
+                ctaSub: "直接咨询", ctaCallBtn: "致电前台接待处", floatBadge: "联系前台",
+                footerCopy: "© 2026 三角形酒店 (Triangle Hotel). 保留所有权利。高端四星级住宿。", f1: "高速Wi-Fi覆盖区", f2: "高端酒廊酒吧", f3: "24/7 前台"
+            }
+        };
+
+        function setLanguage(lang) {
+            // Check directionality requirements for target language
+            if(lang === 'ar') {
+                document.documentElement.dir = 'rtl';
+            } else {
+                document.documentElement.dir = 'ltr';
+            }
+
+            // Loop and translate data fields
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerText = translations[lang][key];
+                }
+            });
+
+            // Update active state class styling for desktop rail buttons
+            const languages = ['en', 'am', 'so', 'ar', 'fr', 'zh'];
+            languages.forEach(l => {
+                const btn = document.getElementById(`lang-${l}`);
+                if (btn) {
+                    if (l === lang) {
+                        btn.className = "px-3 py-1.5 rounded-lg transition bg-amber-500 text-slate-950";
+                    } else {
+                        btn.className = "px-3 py-1.5 rounded-lg transition hover:text-white text-slate-400";
+                    }
+                }
+            });
+        }
+    </script>
 </body>
 </html>
