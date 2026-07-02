@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Triangle Hotel | ትሪያንግል ሆቴል</title>
+    <title>Triangle Hotel | ትሪያንግል ሆቴል | Hoteela Triyaangil</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -17,24 +17,26 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
             <div class="flex flex-col">
                 <span class="text-xl font-bold tracking-wider text-white">Triangle Hotel</span>
-                <span class="text-xs text-amber-500 font-medium tracking-widest uppercase">ትሪያንግል ሆቴል</span>
+                <span class="text-[10px] text-amber-500 font-medium tracking-widest uppercase">ትሪያንግል ሆቴል • Hoteela Triyaangil</span>
             </div>
             
-            <!-- Six-Language Selector Rail -->
-            <div class="hidden lg:flex items-center space-x-1 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800 text-xs font-semibold">
-                <button onclick="setLanguage('en')" id="lang-en" class="px-3 py-1.5 rounded-lg transition bg-amber-500 text-slate-950">English</button>
-                <button onclick="setLanguage('am')" id="lang-am" class="px-3 py-1.5 rounded-lg transition hover:text-white">አማርኛ</button>
-                <button onclick="setLanguage('so')" id="lang-so" class="px-3 py-1.5 rounded-lg transition hover:text-white">Soomaali</button>
-                <button onclick="setLanguage('ar')" id="lang-ar" class="px-3 py-1.5 rounded-lg transition hover:text-white">العربية</button>
-                <button onclick="setLanguage('fr')" id="lang-fr" class="px-3 py-1.5 rounded-lg transition hover:text-white">Français</button>
-                <button onclick="setLanguage('zh')" id="lang-zh" class="px-3 py-1.5 rounded-lg transition hover:text-white">中文</button>
+            <!-- Seven-Language Selector Rail -->
+            <div class="hidden xl:flex items-center space-x-1 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800 text-xs font-semibold">
+                <button onclick="setLanguage('en')" id="lang-en" class="px-2.5 py-1.5 rounded-lg transition bg-amber-500 text-slate-950">English</button>
+                <button onclick="setLanguage('am')" id="lang-am" class="px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400">አማርኛ</button>
+                <button onclick="setLanguage('om')" id="lang-om" class="px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400">Afaan Oromoo</button>
+                <button onclick="setLanguage('so')" id="lang-so" class="px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400">Soomaali</button>
+                <button onclick="setLanguage('ar')" id="lang-ar" class="px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400">العربية</button>
+                <button onclick="setLanguage('fr')" id="lang-fr" class="px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400">Français</button>
+                <button onclick="setLanguage('zh')" id="lang-zh" class="px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400">中文</button>
             </div>
 
             <!-- Responsive Mobile Selector Fallback Dropdown -->
-            <div class="lg:hidden">
+            <div class="xl:hidden">
                 <select onchange="setLanguage(this.value)" class="bg-slate-900 border border-slate-800 text-white rounded-lg px-2 py-1.5 text-xs font-semibold">
                     <option value="en">English</option>
                     <option value="am">አማርኛ</option>
+                    <option value="om">Afaan Oromoo</option>
                     <option value="so">Soomaali</option>
                     <option value="ar">العربية</option>
                     <option value="fr">Français</option>
@@ -177,7 +179,6 @@
             <!-- Card 8: Pool Side Escape -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
                 <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <!-- Clean image overlay container: internal asset tags stripped cleanly -->
                     <img src="B10.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
@@ -190,7 +191,6 @@
             <!-- Card 9: Secure Parking -->
             <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
                 <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
-                    <!-- Clean image overlay container: internal asset tags stripped cleanly -->
                     <img src="B5.png" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
                 <div class="p-6">
@@ -307,21 +307,41 @@
                 ctaSub: "Direct Inquiries", ctaCallBtn: "Call Reception Desk", floatBadge: "Contact Reception",
                 footerCopy: "© 2026 Triangle Hotel. All Rights Reserved. Premium 4-Star Accommodations.", f1: "High-Speed Wi-Fi Zone", f2: "Premium Lounge Bar", f3: "24/7 Front Desk"
             },
+            om: {
+                callReception: "Reseepshinii Bilbili", heroBadge: "Iddoo Jireenyaa Filatamaa fi Boqonnaa",
+                heroTitle: "Miidhagina Ammayyaa fi Ijaarsa Bareedaa", heroDesc: "Dizayinii addaa fi ijaarama gamoo keenya darbii dachaatiin muuxannoo argadhaa. Naannoon keenya guutummaatti amansiisaa ta'ee nageenya olaanaa, simannaa gaarii fi tasgabbii guutuu kenna.",
+                exploreBtn: "Hoteela Daawwadhu", bookBtn: "Amma Bakka Qabadhu", portfolioTitle: "Boosawwan Hoteelichaa", portfolioSub: "Iddoon bakkichaa hundi imaltoota daldalaa, maatii fi keessummoota boqonnaa addunyaatiif yaadamee qophaa'e.",
+                c1Badge: "Nageenya & Ga'umsa", c1Title: "Balbala Seensa Guddicha", c1Desc: "Naannoon balbala seensaa eegumsa cimaa fi bulchiinsa baredaa qabu, akkuma geessaniin nageenya guutuu fi tasgabbii olaanaa kenna.",
+                c2Badge: "Iddoo Jireenyaa Qananii", c2Meta: "65 M² / Siree Guddaa", c2Title: "Kifloota Ofisii Ol'aanaa", c2Desc: "Madaallii quubsaa iddoo hojii daldalaa fi kifloota qananii, tasgabbii qabanii fi siree firaashii laafaa qaban walitti maku.",
+                c3Badge: "Iddoo Jireenyaa", c3Title: "Kifloota Ifa Biiftuu", c3Desc: "Ifa uumamaa baredaadhaan dammaqaa. Suteewwan keessummaa qulqulluu keenya irraa kallattiidhaan ifa biiftuu ganamaa baredaa ta'een bohaaraa.",
+                c4Badge: "Nyaata & Dhugaatii", c4Title: "Mana Nyaataa fi Laawnjii", c4Desc: "Iddoo sadarkaa olaanaa dhugaatii qabbaneessaa, laaqana daldalaa fi marii hawaasaatiif qophaa'e.",
+                c5Badge: "Waltajjiiwwan & Walga'iiwwan", c5Title: "Galma Cidhaa fi Walga'ii", c5Desc: "Ijaarsa galma bal'aa fi dacha ta'e, leenjii hojii, cidha fi agarsiisawwan addaatiif kan ta'u.",
+                c6Badge: "Boqonnaa Maatii", c6Title: "Haroolee Daakannaa Ijoollee", c6Desc: "Bakka daakannaa ijoolleef oolu, amansiisaa fi qulqulluu, maatiin dhuma torbanii gammachuun akka dabarsaniif ijaarame.",
+                c7Badge: "Aadaa", c7Title: "Sirna Buna Aadaa", c7Desc: "Sirna buna baasuu aadaa keenya kan guyyaa guyyaatiin simannaa kabaja Itoophiyaa isa dhugaa argadhaa.",
+                c8Badge: "Bashannana", c8Title: "Boqonnaa Qarqara Haaraa Daakannaa", c8Desc: "An ideal and affordable urban oasis configured with lounging decks, clean crystal waters, and quick-access poolside catering options.",
+                c9Badge: "Mijatama", c9Title: "Iddoo Dhaabbannaa Amansiisaa", c9Desc: "Iddoo bal'aa, eegumsa cimaa fi hordoffii qabu, keessummoota halkan bulanii fi sagantaa gurguddaaf konkolaataa baay'ee simachuu kan danda'u.",
+                c10Badge: "Ilaalcha", c10Title: "Daawwanna Qarqara Haaraa", c10Desc: "Dizayinii banaa fi qabbaneessaa ta'etti bohaaraa. Baalkoniin keenya inni gubbaa bishaan qulqulluu sana ilaaluuf bakka gaariidha.",
+                c11Badge: "Hawaasa", c11Title: "Yeroo Keessummoota Addunyaa", c11Desc: "Iddoo filatamaa walga'iiwwan kofraansii naannoo, tuuristoota addunyaa fi hoggantoota daldalaa dachaatiif.",
+                c12Badge: "Aadaa Nyaataa", c12Title: "Nyaata Mi'aawaa fi Aadaa", c12Desc: "Our world-class culinary venue serves everything from crisp, authentic artisanal pizzas to exquisite gourmet delicacies daily.",
+                ctaTitle: "Sagantaa qopheessuu ykn boqonnaa fudhachuu barbaaddu?", ctaDesc: "Kallattiidhaan miiska iddoo qabannaa keenya qunnamaa. Deeggarsa dafanii bakka qabachuu fi kofraansiidhaaf kaffaltii addaa ni dhiyeessina.",
+                ctaSub: "Gaaffii Kallattii", ctaCallBtn: "Miiska Reseepshinii Bilbili", floatBadge: "Reseepshinii Qunnami",
+                footerCopy: "© 2026 Hoteela Triyaangil. Mirgi Hunduu Eegamaadha. Teessuma Sadarkaa Urjii 4.", f1: "Wi-Fi Ariitii Cimaa", f2: "Laawnjii Baarii Filatamaa", f3: "Tajaajila Sa'aatii 24/7"
+            },
             am: {
                 callReception: "ሪሴፕሽን ይደውሉ", heroBadge: "ፕሪሚየም ማረፊያ እና መዝናኛ",
                 heroTitle: "ዘመናዊ ውበት እና አስደናቂ አርክቴክቸር", heroDesc: "የመልከ-ብዙ ፎቅ ህንፃችንን አስደናቂ ንድፍ ይመልከቱ። ፍጹም አስተማማኝ ጥበቃ፣ ከፍተኛ እንግዳ ተቀባይነት እና ሙሉ የአእምሮ ሰላም ማረጋገጫ።",
                 exploreBtn: "ሆቴሉን ይቃኙ", bookBtn: "አሁንኑ ቦታ ይያዙ", portfolioTitle: "የሆቴሉ መገለጫዎች", portfolioSub: "እያንዳንዱ ክፍል ለንግድ ተጓዦች፣ ለቤተሰቦች እና ለአለም አቀፍ እንግዶች ታስቦ የተዘጋጀ ነው።",
-                c1Badge: "ደህንነት እና መግቢያ", c1Title: "ታላቁ የፊት በር መግቢያ", c1Desc: "ከደረሱበት ቅጽበት ጀምሮ ከፍተኛ ደህንነትን እና ወደር የለሽ የአእምሮ ሰላምን የሚያረጋግጥ በጥንቃቄ የሚመራ የፊት በር።",
+                c1Badge: "ደህንነት እና መግቢያ", c1Title: "ታላቁ የፊት በር መግቢያ", c1Desc: "ከደረሱበት ቅጽበት ጀምሮ ከፍተኛ ደህንነትን እና ወደር የለሽ የአእምሮ ሰላምን የሚያረጋግጥ በጥንቃቄ የሚመራ የፊት በር。",
                 c2Badge: "የቅንጦት ማረፊያ", c2Meta: "65 ካሬ ሜትር / ኪንግ ቤድ", c2Title: "ኤግዚኪውቲቭ ስዊት ክፍሎች", c2Desc: "ምቹ የንግድ የሥራ ቦታዎችን ከጸጥተኛ እና አስደናቂ የቅንጦት አቀማመጦች እንዲሁም ምቹ አልጋዎች ጋር ፍጹም ያገናኘ።",
                 c3Badge: "ማረፊያዎች", c3Title: "ሳንሻይን ቪስታ ክፍሎች", c3Desc: "በሚያምር የተፈጥሮ ብርሃን ተደስተው ይንቁ። ከንጹህ እና እንከን የለሽ የእንግዳ ማረፊያ ክፍሎቻችን አስደናቂ የጠዋት የፀሐይ ብርሃንን ይደሰቱ።",
                 c4Badge: "የምግብ ዝግጅት", c4Title: "ሬስቶራንት እና ላውንጅ", c4Desc: "ለሚያድሱ መጠጦች፣ ለሙያዊ የሥራ ምሳዎች እና ለደመቁ ውይይቶች ተስማሚ የሆነ ውብ አቀማመጥ።",
-                c5Badge: "ክስተቶች እና ስብሰባዎች", c5Title: "የሰርግ እና የስብሰባ አዳራሽ", c5Desc: "ለድርጅታዊ አውደ ጥናቶች፣ ለታላላቅ ድግሶች እና ለሰርግ በዓላት ፍጹም የሆነ ሰፊ አዳራሽ።",
-                c6Badge: "የቤተሰብ መዝናኛ", c6Title: "ለህጻናት የተዘጋጀ ዋና ገንዳ", c6Desc: "ቤተሰቦች ቅዳሜና እሁድን በሙሉ ምቾት እንዲያሳልፉ ተብሎ የተሰራ አስተማማኝ እና ንጹህ የዋና ገንዳ።",
+                c5Badge: "ክስተቶች እና ስብሰባዎች", c5Title: "የሰርግ እና የስብሰባ አዳራሽ", c5Desc: "ለድርጅታዊ አውደ ጥናቶች、ለታላላቅ ድግሶች እና ለሰርግ በዓላት ፍጹም የሆነ ሰፊ አዳራሽ።",
+                c6Badge: "የቤተሰብ መዝናኛ", c6Title: "ለህጻናት የተዘጋጀ ዋና ገንዳ", c6Desc: "ቤተሰቦች ቅዳሜና እሁድን በሙሉ ምቾት እንዲያሳልፉ ተብሎ የተሰራ አስተማማኝ እና ንጹህ የዋና ገንዳ。",
                 c7Badge: "ባህል", c7Title: "ባህላዊ የቡና ሥነ-ሥርዓት", c7Desc: "በየቀኑ በሚዘጋጀው ውብ ባህላዊ የቡና ማቅረብ ሥነ-ሥርዓታችን እውነተኛውን የኢትዮጵያ እንግዳ ተቀባይነት ያጣጥሙ።",
-                c8Badge: "መዝናኛ", c8Title: "ጸጥተኛ የዋና ገንዳ ዳርቻ ማረፊያ", c8Desc: "የመዝናኛ ወንበሮች፣ ንጹህ ውሃ እና ፈጣን የምግብ አገልግሎት ያካተተ ተመጣጣኝ የከተማ ውስጥ መዝናኛ።",
-                c9Badge: "ምቾት", c9Title: "አስተማማኝ የውስጥ የመኪና ማቆሚያ", c9Desc: "ለሊት እንግዶች እና ለትላልቅ ፕሮግራሞች በቂ፣ በጠበቀ ጥበቃ የሚጠበቅ እና ቁጥጥር የሚደረግበት ሰፊ ቦታ።",
+                c8Badge: "መዝናኛ", c8Title: "ጸጥተኛ የዋና ገንዳ ዳርቻ ማረፊያ", c8Desc: "የመዝናኛ ወንበሮች、ንጹህ ውሃ እና ፈጣን የምግብ አገልግሎት ያካተተ ተመጣጣኝ የከተማ ውስጥ መዝናኛ።",
+                c9Badge: "ምቾት", c9Title: "አስተማማኝ የውስጥ የመኪና ማቆሚያ", c9Desc: "ለሊት እንግዶች እና ለትላልቅ ፕሮግራሞች በቂ、በጠበቀ ጥበቃ የሚጠበቅ እና ቁጥጥር የሚደረግበት ሰፊ ቦታ።",
                 c10Badge: "ዕይታዎች", c10Title: "አስደናቂ የዋና ገንዳ ዕይታ", c10Desc: "በክፍት እና አዲስ ዲዛይን ይደሰቱ። የላይኛው እይታችን ወደ ንጹህ የዋና ገንዳ ውሃዎች የሚመለከት ምርጥ ዕይታ ያቀርባል።",
-                c11Badge: "ማህበረሰብ", c11Title: "የአለም አቀፍ እንግዶች ጊዜያት", c11Desc: "ለቀጣናዊ የድርጅት ስብሰባዎች፣ ለአለም አቀፍ ቱሪስቶች እና ለንግድ ልዑካን ተመራጭ መዳረሻ።",
+                c11Badge: "ማህበረሰብ", c11Title: "የአለም አቀፍ እንግዶች ጊዜያት", c11Desc: "ለቀጣናዊ የድርጅት ስብሰባዎች、ለአለም አቀፍ ቱሪስቶች እና ለንግድ ልዑካን ተመራጭ መዳረሻ።",
                 c12Badge: "የምግብ ጥበብ", c12Title: "ጣፋጭ እና ምርጥ ምግቦች", c12Desc: "የአለም አቀፍ ደረጃ የምግብ ማእከላችን በየቀኑ አዳዲስ ፒዛዎችን እና ምርጥ ምግቦችን ያቀርባል።",
                 ctaTitle: "ፕሮግራም ለማዘጋጀት ወይም ለማረፍ አቅደዋል?", ctaDesc: "በቀጥታ ከቦታ ማስያዣ ክፍላችን ጋር ይገናኙ። ፈጣን የቦታ ማስያዝ ድጋፍ እና ልዩ የድርጅት ጥቅሎች ይገኛሉ።",
                 ctaSub: "ቀጥታ ጥያቄዎች", ctaCallBtn: "ሪሴፕሽን ጠረጴዛ ይደውሉ", floatBadge: "ሪሴፕሽን ያግኙ",
@@ -331,7 +351,7 @@
                 callReception: "Wac Soo-dhaweynta", heroBadge: "Huteel Premium & Madadaalo",
                 heroTitle: "Xarrago Casri ah & Naqshad Cajiib ah", heroDesc: "Khibrad u yeelo naqshadda cajiibka ah ee dhismahayaga dabaqyada badan leh. Amni buuxa, martidood qaadasho heer sarre ah, iyo xasilooni maskaxeed.",
                 exploreBtn: "Baadh Huteelka", bookBtn: "Hada Qabo Jagada", portfolioTitle: "Erayada Huteelka", portfolioSub: "Boos kasta waxaa loogu talagalay si gaar ah dadka safarka ah, qoysaska, iyo martida caalamiga ah.",
-                c1Badge: "Amniga & Imaatinka", c1Title: "Ilaaladii Albaabka Wayn", c1Desc: "Albaabka hore oo aad u ammaan badan si loo xaqiijiyo badbaadada ugu sarreysa iyo xasilloonida maskaxda laga bilaabo xilliga aad timaaddo.",
+                c1Badge: "Amniga & Imaatinka", c1Title: "Ilaaladii Albaabka Wayn", c1Desc: "Albaabka hore oo aad u ammaan badan si loo xaqiijiyo badbaadada ugu sarreysa iyo xasillooniya maskaxda laga bilaabo xilliga aad timaaddo.",
                 c2Badge: "Hurdada Raaxada", c2Meta: "65 M² / Sariir King", c2Title: "Qolalka Executive Sweet", c2Desc: "Isku dheelitirnaan qumman oo ka dhexaysa goobaha shaqada ee ergonomic iyo naqshado raaxo leh oo leh gogol aad u jilicsan.",
                 c3Badge: "Hurdada", c3Title: "Qolalka Sunshine Vista", c3Desc: "Ku soo toos iftiinka dabiiciga ah ee quruxda badan. Ku raaxayso aragtida qorraxda subaxnimo si toos ah qolalkayaga nadiifka ah.",
                 c4Badge: "Cunnooyinka", c4Title: "Maqaayada & Hoolka Nasashada", c4Desc: "Goob aad u qurux badan oo loogu talagalay cabitaannada qaboojiyaha, qado ganacsi oo xirfad leh, iyo sheekaysi firfircoon.",
@@ -382,7 +402,7 @@
                 c9Badge: "Commodité", c9Title: "Parking Sécurisé sur Place", c9Desc: "Des espaces vastes et étroitement gardés pour faciliter les arrivées des clients d'affaires et des grandes réceptions.",
                 c10Badge: "Vistas", c10Title: "Vue Panoramique sur la Piscine", c10Desc: "Profitez de l'esthétique du design ouvert. Notre disposition en terrasse supérieure offre un point de vue idéal sur les eaux propres.",
                 c11Badge: "Communauté", c11Title: "Moments des Invités Internationaux", c11Desc: "La destination préférée pour les retraites d'entreprise régionales, les touristes internationaux et les délégués commerciaux.",
-                c12Badge: "Gastronomie", c12Title: "Cuisine Artisanale & Gourmande", c12Desc: "Notre restaurant de classe mondiale sert quotidiennement des pizzas artisanales croustillantes et des spécialités gastronomiques.",
+                c12Badge: "Gastronomy", c12Title: "Cuisine Artisanale & Gourmande", c12Desc: "Notre restaurant de classe mondiale sert quotidiennement des pizzas artisanales croustillantes et des spécialités gastronomiques.",
                 ctaTitle: "Vous planifiez un événement ou un séjour?", ctaDesc: "Contactez directement notre comptoir de réservation. Assistance immédiate et forfaits corporatifs disponibles.",
                 ctaSub: "Demandes Directes", ctaCallBtn: "Appeler le secrétariat", floatBadge: "Contacter Réception",
                 footerCopy: "© 2026 Triangle Hotel. Tous droits réservés. Hébergement de qualité.", f1: "Zone Wi-Fi haut débit", f2: "Bar-salon premium", f3: "Réception 24/7"
@@ -410,14 +430,14 @@
         };
 
         function setLanguage(lang) {
-            // Check directionality requirements for target language
+            // Assert script layout direction parameters
             if(lang === 'ar') {
                 document.documentElement.dir = 'rtl';
             } else {
                 document.documentElement.dir = 'ltr';
             }
 
-            // Loop and translate data fields
+            // Execute component string value replacement
             const elements = document.querySelectorAll('[data-i18n]');
             elements.forEach(element => {
                 const key = element.getAttribute('data-i18n');
@@ -426,15 +446,15 @@
                 }
             });
 
-            // Update active state class styling for desktop rail buttons
-            const languages = ['en', 'am', 'so', 'ar', 'fr', 'zh'];
+            // Update configuration track selection active styling states 
+            const languages = ['en', 'am', 'om', 'so', 'ar', 'fr', 'zh'];
             languages.forEach(l => {
                 const btn = document.getElementById(`lang-${l}`);
                 if (btn) {
                     if (l === lang) {
-                        btn.className = "px-3 py-1.5 rounded-lg transition bg-amber-500 text-slate-950";
+                        btn.className = "px-2.5 py-1.5 rounded-lg transition bg-amber-500 text-slate-950";
                     } else {
-                        btn.className = "px-3 py-1.5 rounded-lg transition hover:text-white text-slate-400";
+                        btn.className = "px-2.5 py-1.5 rounded-lg transition hover:text-white text-slate-400";
                     }
                 }
             });
