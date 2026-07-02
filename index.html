@@ -3,628 +3,254 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="web-title">Benmas Hotel - Premium 4-Star Luxury</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- Google Fonts for Premium Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght=300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Triangle Hotel | ትሪያንግል ሆቴል - Premium Accommodations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-        }
-        .font-serif {
-            font-family: 'Playfair Display', serif;
-        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased scroll-smooth">
+<body class="bg-[#0f172a] text-slate-200 antialiased selection:bg-amber-500 selection:text-slate-900">
 
-    <!-- 1. HEADER & NAVIGATION -->
-    <header class="absolute top-0 left-0 right-0 z-50 bg-gradient-to-b from-black/60 to-transparent">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between gap-4">
-            <div class="text-white shrink-0">
-                <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide block">Benmas Hotel</span>
-                <span class="text-xs uppercase tracking-widest text-amber-400 block -mt-1">ቤንማስ ሆቴል · 4-Star Luxury</span>
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0f172a]/80 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="text-xl font-bold tracking-wider text-white">Triangle Hotel</span>
+                <span class="text-xs text-amber-500 font-medium tracking-widest uppercase">ትሪያንግል ሆቴል</span>
             </div>
             
-            <!-- Desktop Nav -->
-            <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-white font-medium text-sm tracking-wide">
-                <a href="#overview" data-translate="nav-overview" class="hover:text-amber-400 transition-colors">Overview</a>
-                <a href="#rooms" data-translate="nav-rooms" class="hover:text-amber-400 transition-colors">Sweet Rooms</a>
-                <a href="#garden" data-translate="nav-garden" class="hover:text-amber-400 transition-colors">Lakeside Garden</a>
-                <a href="#dining" data-translate="nav-dining" class="hover:text-amber-400 transition-colors">Dining & Pizza</a>
-                <a href="#reviews" data-translate="nav-reviews" class="hover:text-amber-400 transition-colors">Reviews</a>
-            </nav>
-
-            <!-- Language Switcher & Call Button Wrapper -->
-            <div class="flex items-center space-x-4">
-                <!-- Premium Language Pill -->
-                <div class="flex items-center space-x-2 text-white text-xs font-semibold bg-black/40 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10 shadow-inner">
-                    <button onclick="setLanguage('en')" id="lang-en" class="text-amber-400 font-bold transition-colors cursor-pointer focus:outline-none">EN</button>
-                    <span class="text-white/20 text-[10px]">|</span>
-                    <button onclick="setLanguage('am')" id="lang-am" class="hover:text-amber-400 transition-colors cursor-pointer focus:outline-none">አማ</button>
-                    <span class="text-white/20 text-[10px]">|</span>
-                    <button onclick="setLanguage('zh')" id="lang-zh" class="hover:text-amber-400 transition-colors cursor-pointer focus:outline-none">中文</button>
-                </div>
-
-                <div class="hidden md:block">
-                    <a href="tel:0918340958" data-translate="btn-call" class="bg-amber-500 hover:bg-amber-600 text-slate-950 px-5 py-2.5 rounded-full font-semibold text-sm tracking-wide shadow-lg transition-all transform hover:-translate-y-0.5 inline-block whitespace-nowrap">
-                        Call: 091 834 0958
-                    </a>
-                </div>
+            <div class="hidden md:flex items-center space-x-1 bg-slate-900/90 p-1.5 rounded-xl border border-slate-800 text-xs font-semibold">
+                <button class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 transition">English</button>
+                <button class="px-3 py-1.5 rounded-lg hover:text-white transition">አማርኛ</button>
+                <button class="px-3 py-1.5 rounded-lg hover:text-white transition">Afaan Oromoo</button>
+                <button class="px-3 py-1.5 rounded-lg hover:text-white transition">中文</button>
             </div>
 
-            <!-- Mobile Menu Indicator -->
-            <button class="md:hidden text-white p-2 focus:outline-none">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-            </button>
+            <div>
+                <a href="tel:0251122193" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-amber-500 text-slate-950 font-bold hover:bg-amber-400 transition text-sm">
+                    Call Reception
+                </a>
+            </div>
         </div>
     </header>
 
-    <!-- 2. HERO SECTION (Using B1.png - The Building) -->
-    <section class="relative h-screen flex items-center justify-center bg-slate-900 overflow-hidden">
-        <img src="B1.png" alt="Benmas Hotel Main Building Exterior" class="absolute inset-0 w-full h-full object-cover opacity-70 transform scale-105 transition-transform duration-1000">
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-black/50"></div>
+    <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden border-b border-slate-800">
+        <div class="absolute inset-0 z-0">
+            <img src="B1.png" alt="Triangle Hotel Main Building" class="w-full h-full object-cover opacity-35 scale-105 transition-transform duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-[#0f172a]/60 to-transparent"></div>
+        </div>
         
-        <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
-            <span data-translate="hero-tag" class="text-xs uppercase tracking-widest text-amber-400 font-semibold mb-3 block">Welcome to Premium Comfort</span>
-            <h1 data-translate="hero-title" class="font-serif text-4xl sm:text-6xl lg:text-7xl text-white font-bold tracking-tight mb-6 leading-tight">
-                Modern Elegance & Exquisite Architecture
+        <div class="relative z-10 max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20 mb-6">
+                Premium Accommodations & Leisure
+            </span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight leading-none mb-6">
+                Modern Elegance & <br><span class="text-amber-500">Exquisite Architecture</span>
             </h1>
-            <p data-translate="hero-desc" class="text-lg sm:text-xl text-slate-200 font-light max-w-2xl mx-auto mb-10 tracking-wide">
-                Experience the landmark striking design of our modern multi-story complex. From luxury suites to state-of-the-art facilities, your perfect stay starts from ETB 4,366.
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto mb-10">
+                Experience the landmark striking design of our multi-story complex. Fully secure parameters ensuring maximum safety, premium hospitality, and absolute peace of mind.
             </p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="tel:0918340958" data-translate="hero-btn-book" class="w-full sm:w-auto px-8 py-4 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-full transition-all shadow-xl tracking-wide uppercase text-xs">
-                    Book Stay From ETB 4,366
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#showcase" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-medium border border-slate-700 transition">
+                    Explore Property
                 </a>
-                <a href="#overview" data-translate="hero-btn-explore" class="w-full sm:w-auto px-8 py-4 border-2 border-white/80 hover:border-white text-white font-semibold rounded-full transition-all tracking-wide uppercase text-xs backdrop-blur-sm">
-                    Explore Hotel
+                <a href="tel:0251122193" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl transition shadow-lg shadow-amber-500/10">
+                    Book Stay Now
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- 3. OVERVIEW SECTION (Using B6.png - Front Gate, B10.png - Reception, B4.png - Restaurant/Bar) -->
-    <section id="overview" class="py-20 lg:py-28 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                
-                <div class="lg:col-span-5 space-y-6">
-                    <div class="flex items-center space-x-2 text-amber-600 font-semibold text-xs tracking-widest uppercase">
-                        <span data-translate="ov-tag">First-Class Hospitality</span>
-                    </div>
-                    <h2 data-translate="ov-title" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 leading-tight">
-                        Secured, Grand, & Always Welcoming
-                    </h2>
-                    <p data-translate="ov-desc" class="text-slate-600 leading-relaxed">
-                        From the very second you arrive at our secure parameters, Benmas Hotel delivers an uncompromising standard of high-tier service. Our architectural layouts gracefully pair pristine common lounges with quiet, elite spaces tailored for both executive travelers and relaxed vacationers.
-                    </p>
-                    <div class="grid grid-cols-2 gap-4 pt-4 text-sm font-medium text-slate-700">
-                        <div class="flex items-center space-x-2"><span class="w-2 h-2 rounded-full bg-amber-500"></span> <span data-translate="ov-f1">24/7 Secure Main Gate</span></div>
-                        <div class="flex items-center space-x-2"><span class="w-2 h-2 rounded-full bg-amber-500"></span> <span data-translate="ov-f2">Express Reception Desk</span></div>
-                        <div class="flex items-center space-x-2"><span class="w-2 h-2 rounded-full bg-amber-500"></span> <span data-translate="ov-f3">Premium Lounge Bar</span></div>
-                        <div class="flex items-center space-x-2"><span class="w-2 h-2 rounded-full bg-amber-500"></span> <span data-translate="ov-f4">High-Speed Wi-Fi Area</span></div>
-                    </div>
-                </div>
-
-                <div class="lg:col-span-7 grid grid-cols-12 gap-4">
-                    <!-- B6.png: Front Gate -->
-                    <div class="col-span-12 shadow-xl rounded-2xl overflow-hidden aspect-video relative group">
-                        <img src="B6.png" alt="Benmas Hotel Secure Front Gate Entryway" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 p-4 text-white">
-                            <p data-translate="img-gate-tag" class="text-xs uppercase text-amber-400 tracking-wider font-semibold">Grand Front Gate Entryway</p>
-                            <p data-translate="img-gate-desc" class="text-sm font-light">Highly secure, beautifully managed front gate parameters ensuring maximum safety and peace of mind.</p>
-                        </div>
-                    </div>
-                    <!-- B10.png: Reception -->
-                    <div class="col-span-6 shadow-lg rounded-2xl overflow-hidden aspect-square relative group">
-                        <img src="B10.png" alt="Benmas Hotel Professional Reception Desk" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 p-3 text-white">
-                            <p data-translate="img-rec-tag" class="text-xs uppercase text-amber-400 tracking-wider font-semibold">24/7 Reception Lobby</p>
-                            <p data-translate="img-rec-desc" class="text-xs font-light text-slate-300">Warm hospitality and instant check-in assistance.</p>
-                        </div>
-                    </div>
-                    <!-- B4.png: Restaurant/Bar Lounge -->
-                    <div class="col-span-6 shadow-lg rounded-2xl overflow-hidden aspect-square relative group">
-                        <img src="B4.png" alt="Benmas Hotel Premium Lounge Bar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 p-3 text-white">
-                            <p data-translate="img-bar-tag" class="text-xs uppercase text-amber-400 tracking-wider font-semibold">The Restaurant Lounge</p>
-                            <p data-translate="img-bar-desc" class="text-xs font-light text-slate-300">An upscale setting for refreshing drinks and conversations.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+    <main id="showcase" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-white tracking-tight sm:text-4xl">Property Portfolio</h2>
+            <p class="mt-4 text-slate-400">Every space configured intentionally for business travelers, families, and international leisure guests.</p>
         </div>
-    </section>
 
-    <!-- 4. ROOMS & SUITES SECTION (Using B3.png - Sweet Rooms, B2.png - Sunshine) -->
-    <section id="rooms" class="py-20 lg:py-28 bg-slate-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span data-translate="rm-tag" class="text-amber-400 font-semibold text-xs tracking-widest uppercase block">Luxurious Accommodations</span>
-                <h2 data-translate="rm-title" class="font-serif text-3xl sm:text-5xl font-bold tracking-tight">Our Premium Sweet Rooms & Views</h2>
-                <div class="w-16 h-0.5 bg-amber-500 mx-auto mt-4"></div>
-                <p data-translate="rm-desc" class="text-slate-400 text-sm max-w-xl mx-auto font-light">
-                    Explore an exceptional range of space configurations tailored perfectly for ultra-comfort, pristine interior detailing, and scenic views.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
-                <!-- Suite Card 1 (B3.png) -->
-                <div class="group bg-slate-800 rounded-3xl overflow-hidden shadow-2xl flex flex-col justify-between border border-slate-700/50">
-                    <div class="relative overflow-hidden aspect-video">
-                        <img src="B3.png" alt="Executive Sweet Room Presentation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-6 space-y-3">
-                        <div class="flex items-center justify-between text-xs tracking-wider text-amber-400 font-medium uppercase">
-                            <span data-translate="c1-space">65 M² Space</span>
-                            <span data-translate="c-king">King Bed</span>
-                        </div>
-                        <h3 data-translate="c1-title" class="font-serif text-xl font-bold group-hover:text-amber-400 transition-colors">Executive Sweet Rooms</h3>
-                        <p data-translate="c1-desc" class="text-slate-400 text-xs leading-relaxed">
-                            Perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.
-                        </p>
-                    </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B1.png" alt="Grand Front Gate Entryway" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
                 </div>
-
-                <!-- Suite Card 2 (B2.png) -->
-                <div class="group bg-slate-800 rounded-3xl overflow-hidden shadow-2xl flex flex-col justify-between border border-slate-700/50">
-                    <div class="relative overflow-hidden aspect-video">
-                        <img src="B2.png" alt="Sunshine View from Hotel Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
-                    </div>
-                    <div class="p-6 space-y-3">
-                        <div class="flex items-center justify-between text-xs tracking-wider text-amber-400 font-medium uppercase">
-                            <span data-translate="c2-space">Panoramic Balcony</span>
-                            <span data-translate="c-view">Scenic View</span>
-                        </div>
-                        <h3 data-translate="c2-title" class="font-serif text-xl font-bold group-hover:text-amber-400 transition-colors">Sunshine Vista Rooms</h3>
-                        <p data-translate="c2-desc" class="text-slate-400 text-xs leading-relaxed">
-                            Wake up refreshed to dynamic natural illumination. Enjoy breathtaking morning sunshine views directly from our hotel windows and private balconies.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. FRESH AIR GARDEN & LAKESIDE SECTION (Using B5.png & B7.png) -->
-    <section id="garden" class="py-20 lg:py-28 bg-emerald-950 text-white relative overflow-hidden">
-        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span data-translate="g-tag" class="text-emerald-400 font-semibold text-xs tracking-widest uppercase block">Nature & Serenity</span>
-                <h2 data-translate="g-title" class="font-serif text-3xl sm:text-5xl font-bold tracking-tight">Our Fresh Air Garden & Lakeside Sanctuary</h2>
-                <div class="w-16 h-0.5 bg-emerald-400 mx-auto mt-4"></div>
-                <p data-translate="g-desc" class="text-emerald-200/80 text-sm max-w-xl mx-auto font-light">
-                    Escape into a lush environment designed for ultimate peace, clean air, and unmatched waterside relaxation.
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8 items-center">
-                <div class="space-y-6">
-                    <h3 data-translate="g-sub" class="font-serif text-2xl font-bold text-amber-400">Pristine Botanical Relaxation</h3>
-                    <p data-translate="g-body" class="text-emerald-100/90 text-sm leading-relaxed">
-                        Thoughtfully integrated next to natural water views, our expansive green spaces utilize a dual-zone botanical setup (**B5.png** and **B7.png**). Take an energizing morning stroll through paths surrounded by blooming flora, or unwind by the calm lakeside breeze as the sun sets over the horizon.
-                    </p>
-                    <ul class="space-y-3 text-sm text-emerald-200">
-                        <li class="flex items-center space-x-3">
-                            <span class="text-amber-400">✔</span>
-                            <span data-translate="g-f1">Crisp, unpolluted open-air architecture</span>
-                        </li>
-                        <li class="flex items-center space-x-3">
-                            <span class="text-amber-400">✔</span>
-                            <span data-translate="g-f2">Beautiful lakeside paths & seating areas</span>
-                        </li>
-                        <li class="flex items-center space-x-3">
-                            <span class="text-amber-400">✔</span>
-                            <span data-translate="g-f3">Perfect venue for peaceful morning meditation</span>
-                        </li>
-                    </ul>
-                </div>
-                <div class="grid grid-cols-2 gap-4">
-                    <div class="rounded-2xl overflow-hidden shadow-2xl aspect-square group">
-                        <img src="B5.png" alt="Fresh Air Garden Greenery Layout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="rounded-2xl overflow-hidden shadow-2xl aspect-square group">
-                        <img src="B7.png" alt="Lakeside Garden Scenic View" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. SERVICES & DINING GALLERY (Using B11.png - Restaurant, B9.png - Pizza, B7.png - Dessert) -->
-    <section id="dining" class="py-20 lg:py-28 bg-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-                <span data-translate="din-tag" class="text-amber-600 font-semibold text-xs tracking-widest uppercase block">Culinary Masterpieces</span>
-                <h2 data-translate="din-title" class="font-serif text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight">Exquisite Fine Dining Experiences</h2>
-                <div class="w-16 h-0.5 bg-amber-500 mx-auto mt-4"></div>
-            </div>
-
-            <!-- Main Restaurant Spotlight (B11.png) -->
-            <div class="grid lg:grid-cols-12 gap-12 items-center mb-20">
-                <div class="lg:col-span-6 shadow-2xl rounded-3xl overflow-hidden aspect-4/3 relative group">
-                    <img src="B11.png" alt="Benmas Hotel Luxury Restaurant Dining Room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                </div>
-                <div class="lg:col-span-6 space-y-6">
-                    <span data-translate="r-tag" class="text-amber-600 font-semibold text-xs tracking-widest uppercase block">Gourmet Venue</span>
-                    <h3 data-translate="r-title" class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Our Premium Main Restaurant</h3>
-                    <p data-translate="r-desc" class="text-slate-600 text-sm leading-relaxed">
-                        Our main kitchen area features exquisite buffet arrays and custom gourmet options crafted by top culinary experts. Enjoy your meals in an elegant dining room curated for families, corporate diners, and private romantic dates alike.
-                    </p>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Security & Arrival</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Grand Front Gate Entryway</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Highly secure, beautifully managed front gate perimeters ensuring maximum safety and unparalleled peace of mind from the moment you arrive.</p>
                 </div>
             </div>
 
-            <!-- Pizza & Dessert Grid (B9.png & B7.png) -->
-            <div class="grid md:grid-cols-2 gap-8">
-                <!-- Pizza Food (B9.png) -->
-                <div class="bg-white p-6 rounded-3xl shadow-xl border border-slate-200/60 space-y-4 group">
-                    <div class="rounded-2xl overflow-hidden aspect-video">
-                        <img src="B9.png" alt="Benmas Hotel Premium Pizza Food" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <h4 data-translate="piz-title" class="font-serif text-xl font-bold text-slate-900">Our Signature Pizza Craft</h4>
-                    <p data-translate="piz-desc" class="text-slate-600 text-xs leading-relaxed">
-                        Experience gourmet, freshly baked artisanal pizzas loaded with premium melted cheeses, robust organic tomato bases, and locally sourced fresh meats or vegetable toppings.
-                    </p>
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B6.png" alt="Executive Sweet Rooms" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute top-3 right-3 bg-slate-950/80 text-white text-xs px-2.5 py-1 rounded-md font-medium backdrop-blur-sm border border-slate-800">65 M² Space</div>
                 </div>
-
-                <!-- Dessert Food (B7.png) -->
-                <div class="bg-white p-6 rounded-3xl shadow-xl border border-slate-200/60 space-y-4 group">
-                    <div class="rounded-2xl overflow-hidden aspect-video">
-                        <img src="B7.png" alt="Benmas Hotel Gourmet Dessert Food" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="p-6">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Luxury Lodging</span>
+                        <span class="text-xs text-slate-400 font-medium">King Bed</span>
                     </div>
-                    <h4 data-translate="des-title" class="font-serif text-xl font-bold text-slate-900">Artisanal Fine Dessert Treats</h4>
-                    <p data-translate="des-desc" class="text-slate-600 text-xs leading-relaxed">
-                        Cap off your fine dining routine with sweet culinary masterworks prepared by our expert pastry chefs. Our specialty desserts offer a beautiful blend of rich luxury and premium artistry.
-                    </p>
+                    <h3 class="text-xl font-bold text-white mt-2">Executive Sweet Rooms</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">A perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B2.png" alt="Normal Room & Sunshine Vista" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Accommodations</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Sunshine Vista & Standard Rooms</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Wake up refreshed to dynamic, beautiful natural illumination. Enjoy breathtaking morning sunshine views directly from our crisp, immaculate guest suites.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B7.png" alt="Triangle Hotel Restaurant" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Culinary</span>
+                    <h3 class="text-xl font-bold text-white mt-2">The Restaurant Lounge</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">An upscale, beautifully styled setting optimized for refreshing drinks, professional networking lunches, and vibrant community conversations.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B4.png" alt="Wedding and Meeting Hall" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Events & Conferences</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Wedding & Meeting Hall</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">A grand, highly versatile multi-property architecture configuration perfect for executive corporate workshops, elegant galas, and weddings.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B11.png" alt="Kids Swimming Pool" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Family Leisure</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Dedicated Kids Pool</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Safe, shallow, and pristine swimming environments specifically built for families to enjoy weekend sun with absolute convenience.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B9.png" alt="Ethiopian Coffee Ceremony" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Culture</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Authentic Coffee Ceremony</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Experience the true rich heritage of Ethiopian hospitality with our daily, beautifully curated traditional coffee roasting ritual.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B10.png" alt="Pool Side Layout" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute bottom-3 left-3 bg-slate-950/80 text-[10px] text-amber-400 px-2 py-0.5 rounded border border-slate-800">Includes Asset B3</div>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Recreation</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Serene Pool Side Escape</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">An ideal and affordable urban oasis configured with lounging decks, clean crystal waters, and quick-access poolside catering options.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B5.png" alt="Hotel Parking Facility" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute bottom-3 left-3 bg-slate-950/80 text-[10px] text-amber-400 px-2 py-0.5 rounded border border-slate-800">Includes Asset B12</div>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Convenience</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Secure On-Site Parking</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Ample, tightly guarded, and intelligently tracked spaces to facilitate high-capacity arrivals for both overnight guests and large functions.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B8.png" alt="Scenic Pool Side View" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Vistas</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Scenic Pool Side View</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Bask in the open, refreshing design aesthetics. Our upper terrace layout offers an ideal viewpoint overlooking the clean waters.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B14.png" alt="Foreigner Moment in Hotel" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Community</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Global Guest Moments</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">The preferred destination for regional corporate retreats, international tourists, and cross-border business delegates.</p>
+                </div>
+            </div>
+
+            <div class="group bg-slate-900/50 rounded-2xl border border-slate-800 overflow-hidden hover:border-amber-500/30 transition duration-300">
+                <div class="aspect-video w-full overflow-hidden bg-slate-950 relative">
+                    <img src="B13.png" alt="Gourmet Food Selections" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-bold uppercase text-amber-500 tracking-wider">Gastronomy</span>
+                    <h3 class="text-xl font-bold text-white mt-2">Artisanal & Gourmet Cuisine</h3>
+                    <p class="mt-2 text-sm text-slate-400 leading-relaxed">Our world-class culinary venue serves everything from crisp, authentic artisanal pizzas to exquisite gourmet delicacies daily.</p>
                 </div>
             </div>
 
         </div>
-    </section>
+    </main>
 
-    <!-- 7. TESTIMONIALS & REVIEWS SECTION -->
-    <section id="reviews" class="py-20 lg:py-28 bg-white border-b border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-2">
-                <span data-translate="rev-tag" class="text-amber-600 font-semibold text-xs tracking-widest uppercase block">Guest Experiences</span>
-                <h2 data-translate="rev-title" class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">Highly Rated Comfort</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-8">
-                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
-                    <div class="space-y-4">
-                        <div class="flex text-amber-400 space-x-1">
-                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                        </div>
-                        <p data-translate="rev1-text" class="text-slate-600 italic text-sm leading-relaxed">
-                            "Beautiful multi-story architecture with incredibly secure entry parameters. Checking in via reception was flawless and our premium sweet suite felt completely regal."
-                        </p>
-                    </div>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600 text-sm">B</div>
-                        <div>
-                            <h4 data-translate="rev1-author" class="font-semibold text-sm text-slate-900">Verified Local Guest</h4>
-                            <span data-translate="rev1-sub" class="text-xs text-slate-400">4-Star Hotel Reviewer</span>
-                        </div>
-                    </div>
+    <section class="bg-slate-900 border-t border-slate-800 py-20">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl sm:text-4xl font-bold text-white tracking-tight">Planning an Event or a Relaxing Stay?</h2>
+            <p class="mt-4 text-slate-400 max-w-xl mx-auto">Get in touch directly with our direct booking counter. Instant reservation support and customized corporate packages available.</p>
+            <div class="mt-8 inline-flex flex-col sm:flex-row items-center gap-4 bg-[#0f172a] p-4 rounded-2xl border border-slate-800">
+                <div class="text-left px-4">
+                    <span class="block text-[10px] uppercase tracking-widest font-bold text-slate-500">Direct Inquiries</span>
+                    <span class="text-xl font-bold text-amber-500">025 112 2193</span>
                 </div>
-
-                <div class="bg-slate-50 p-8 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
-                    <div class="space-y-4">
-                        <div class="flex text-amber-400 space-x-1">
-                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                        </div>
-                        <p data-translate="rev2-text" class="text-slate-600 italic text-sm leading-relaxed">
-                            "The dining venue provides a magnificent social setup, and the restaurant serves the crispest artisanal pizzas and gourmet treats I have encountered in a luxury stay."
-                        </p>
-                    </div>
-                    <div class="mt-6 flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-slate-600 text-sm">M</div>
-                        <div>
-                            <h4 data-translate="rev2-author" class="font-semibold text-sm text-slate-900">Verified Business Traveler</h4>
-                            <span data-translate="rev2-sub" class="text-xs text-slate-400">Google Local Guide</span>
-                        </div>
-                    </div>
-                </div>
+                <a href="tel:0251122193" class="w-full sm:w-auto px-6 py-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold rounded-xl transition text-center whitespace-nowrap">
+                    Call Reception Desk
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- 8. FOOTER -->
-    <footer class="bg-slate-950 text-slate-400 py-12 text-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center border-b border-slate-800 pb-8 mb-8">
-                <div>
-                    <h3 class="font-serif text-white font-bold text-lg">Benmas Hotel</h3>
-                    <p data-translate="ft-sub" class="text-xs text-slate-500 mt-1">ቤንማስ ሆቴል · Premium 4-Star Accommodations</p>
-                </div>
-                <div class="flex justify-center space-x-6">
-                    <a href="#overview" data-translate="nav-overview" class="hover:text-white transition-colors">Overview</a>
-                    <a href="#rooms" data-translate="nav-rooms" class="hover:text-white transition-colors">Sweet Rooms</a>
-                    <a href="#garden" data-translate="nav-garden" class="hover:text-white transition-colors">Garden</a>
-                    <a href="#dining" data-translate="nav-dining" class="hover:text-white transition-colors">Dining</a>
-                </div>
-                <div class="text-center md:text-right">
-                    <span data-translate="ft-inq" class="block text-xs text-slate-500">Inquiries & Direct Booking:</span>
-                    <a href="tel:0918340958" class="text-amber-400 font-bold hover:underline tracking-wider text-base">091 834 0958</a>
-                </div>
+    <footer class="border-t border-slate-800/60 bg-[#0f172a] py-8 text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div>
+                <p>&copy; 2026 Triangle Hotel. All Rights Reserved. Premium 4-Star Accommodations.</p>
             </div>
-            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
-                <p id="ft-copy">&copy; 2026 Benmas Hotel. All rights reserved.</p>
-                <p data-translate="ft-design">Designed with premium multi-property architecture benchmarks.</p>
+            <div class="flex space-x-6">
+                <span class="hover:text-slate-400">High-Speed Wi-Fi Zone</span>
+                <span class="hover:text-slate-400">Premium Lounge Bar</span>
+                <span class="hover:text-slate-400">24/7 Front Desk</span>
             </div>
         </div>
     </footer>
 
-    <!-- 9. FLOATING CONCIERGE CHAT WIDGET -->
-    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end space-y-2 pointer-events-none">
-        <div class="pointer-events-auto bg-white text-slate-900 px-4 py-3 rounded-2xl shadow-2xl border border-slate-100 flex items-center space-x-3 animation-fade-in mb-1">
-            <span class="text-lg">👋</span>
-            <div class="text-xs">
-                <p data-translate="chat-title" class="font-bold text-slate-900">Questions? Contact Reception</p>
-                <a href="tel:0918340958" data-translate="chat-sub" class="text-amber-600 font-medium hover:underline">Click to call support</a>
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="tel:0251122193" class="flex items-center gap-3 bg-slate-900 border border-slate-800 hover:border-amber-500/50 p-3 pr-5 rounded-full shadow-2xl transition group backdrop-blur-md">
+            <span class="relative flex h-3 w-3 ml-2">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+            </span>
+            <div class="text-left">
+                <span class="block text-[9px] uppercase tracking-wider text-slate-400 font-bold">Contact Reception</span>
+                <span class="text-xs font-bold text-white group-hover:text-amber-400 transition">025 112 2193</span>
             </div>
-        </div>
-        <a href="tel:0918340958" class="pointer-events-auto bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 flex items-center justify-center relative">
-            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20.224 16.924c-.328-.164-1.94-.957-2.24-1.066-.298-.11-.517-.164-.734.164-.218.328-.844 1.066-1.035 1.284-.19.218-.38.245-.708.082-1.182-.593-2.074-1.037-2.883-2.43-.213-.365-.054-.564.128-.727.164-.147.36-.42.54-.628.18-.21.24-.355.36-.59.12-.24.06-.45-.03-.615-.09-.165-.734-1.77-.1012-2.41-.27-.655-.53-.564-.734-.564-.21 0-.448-.027-.69-.027-.243 0-.637.09-1.002.49-.364.4-.139 1.557.139 2.51.546 1.886 1.867 3.633 3.511 4.34.823.35 1.464.558 1.962.716.827.263 1.58.226 2.176.137.665-.1 1.94-.794 2.213-1.52.274-.727.274-1.348.192-1.48-.082-.132-.298-.21-.627-.375zM12.012 2C6.5 2 2.006 6.5 2.006 12a10 10 0 0 0 1.61 5.37L2.06 22l4.755-1.248A9.9 9.9 0 0 0 12.01 22c5.512 0 10.006-4.5 10.006-10S17.525 2 12.012 2z"/></svg>
-            <span class="absolute -top-1 -right-1 bg-rose-500 text-white font-bold text-[10px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-white">1</span>
         </a>
     </div>
 
-    <!-- 10. TRANSLATION ENGINE SCRIPT -->
-    <script>
-        const translations = {
-            en: {
-                title: "Benmas Hotel - Premium 4-Star Luxury",
-                "nav-overview": "Overview",
-                "nav-rooms": "Sweet Rooms",
-                "nav-garden": "Lakeside Garden",
-                "nav-dining": "Dining & Pizza",
-                "nav-reviews": "Reviews",
-                "btn-call": "Call: 091 834 0958",
-                "hero-tag": "Welcome to Premium Comfort",
-                "hero-title": "Modern Elegance & Exquisite Architecture",
-                "hero-desc": "Experience the landmark striking design of our modern multi-story complex. From luxury suites to state-of-the-art facilities, your perfect stay starts from ETB 4,366.",
-                "hero-btn-book": "Book Stay From ETB 4,366",
-                "hero-btn-explore": "Explore Hotel",
-                "ov-tag": "First-Class Hospitality",
-                "ov-title": "Secured, Grand, & Always Welcoming",
-                "ov-desc": "From the very second you arrive at our secure parameters, Benmas Hotel delivers an uncompromising standard of high-tier service. Our architectural layouts gracefully pair pristine common lounges with quiet, elite spaces tailored for both executive travelers and relaxed vacationers.",
-                "ov-f1": "24/7 Secure Main Gate",
-                "ov-f2": "Express Reception Desk",
-                "ov-f3": "Premium Lounge Bar",
-                "ov-f4": "High-Speed Wi-Fi Area",
-                "img-gate-tag": "Grand Front Gate Entryway",
-                "img-gate-desc": "Highly secure, beautifully managed front gate parameters ensuring maximum safety and peace of mind.",
-                "img-rec-tag": "24/7 Reception Lobby",
-                "img-rec-desc": "Warm hospitality and instant check-in assistance.",
-                "img-bar-tag": "The Restaurant Lounge",
-                "img-bar-desc": "An upscale setting for refreshing drinks and conversations.",
-                "rm-tag": "Luxurious Accommodations",
-                "rm-title": "Our Premium Sweet Rooms & Views",
-                "rm-desc": "Explore an exceptional range of space configurations tailored perfectly for ultra-comfort, pristine interior detailing, and scenic views.",
-                "c1-space": "65 M² Space",
-                "c-king": "King Bed",
-                "c1-title": "Executive Sweet Rooms",
-                "c1-desc": "Perfect balance of ergonomic business workspaces combined seamlessly with serene, restorative premium luxury layouts and plush bedding.",
-                "c2-space": "Panoramic Balcony",
-                "c-view": "Scenic View",
-                "c2-title": "Sunshine Vista Rooms",
-                "c2-desc": "Wake up refreshed to dynamic natural illumination. Enjoy breathtaking morning sunshine views directly from our hotel windows and private balconies.",
-                "g-tag": "Nature & Serenity",
-                "g-title": "Our Fresh Air Garden & Lakeside Sanctuary",
-                "g-desc": "Escape into a lush environment designed for ultimate peace, clean air, and unmatched waterside relaxation.",
-                "g-sub": "Pristine Botanical Relaxation",
-                "g-body": "Thoughtfully integrated next to natural water views, our expansive green spaces utilize a dual-zone botanical setup (B5.png and B7.png). Take an energizing morning stroll through paths surrounded by blooming flora, or unwind by the calm lakeside breeze as the sun sets over the horizon.",
-                "g-f1": "Crisp, unpolluted open-air architecture",
-                "g-f2": "Beautiful lakeside paths & seating areas",
-                "g-f3": "Perfect venue for peaceful morning meditation",
-                "din-tag": "Culinary Masterpieces",
-                "din-title": "Exquisite Fine Dining Experiences",
-                "r-tag": "Gourmet Venue",
-                "r-title": "Our Premium Main Restaurant",
-                "r-desc": "Our main kitchen area features exquisite buffet arrays and custom gourmet options crafted by top culinary experts. Enjoy your meals in an elegant dining room curated for families, corporate diners, and private romantic dates alike.",
-                "piz-title": "Our Signature Pizza Craft",
-                "piz-desc": "Experience gourmet, freshly baked artisanal pizzas loaded with premium melted cheeses, robust organic tomato bases, and locally sourced fresh meats or vegetable toppings.",
-                "des-title": "Artisanal Fine Dessert Treats",
-                "des-desc": "Cap off your fine dining routine with sweet culinary masterworks prepared by our expert pastry chefs. Our specialty desserts offer a beautiful blend of rich luxury and premium artistry.",
-                "rev-tag": "Guest Experiences",
-                "rev-title": "Highly Rated Comfort",
-                "rev1-text": '"Beautiful multi-story architecture with incredibly secure entry parameters. Checking in via reception was flawless and our premium sweet suite felt completely regal."',
-                "rev1-author": "Verified Local Guest",
-                "rev1-sub": "4-Star Hotel Reviewer",
-                "rev2-text": '"The dining venue provides a magnificent social setup, and the restaurant serves the crispest artisanal pizzas and gourmet treats I have encountered in a luxury stay."',
-                "rev2-author": "Verified Business Traveler",
-                "rev2-sub": "Google Local Guide",
-                "ft-sub": "ቤንማስ ሆቴል · Premium 4-Star Accommodations",
-                "ft-inq": "Inquiries & Direct Booking:",
-                "ft-copy": "© 2026 Benmas Hotel. All rights reserved.",
-                "ft-design": "Designed with premium multi-property architecture benchmarks.",
-                "chat-title": "Questions? Contact Reception",
-                "chat-sub": "Click to call support"
-            },
-            am: {
-                title: "ቤንማስ ሆቴል - የ4-ኮከብ የቅንጦት ማረፊያ",
-                "nav-overview": "አጠቃላይ እይታ",
-                "nav-rooms": "የላቁ ክፍሎች",
-                "nav-garden": "የሐይቅ ዳርቻ የአትክልት ስፍራ",
-                "nav-dining": "ምግብና ፒዛ",
-                "nav-reviews": "አስተያየቶች",
-                "btn-call": "ስልክ: 091 834 0958",
-                "hero-tag": "ወደ ላቀ ምቾት እንኳን ደህና መጡ",
-                "hero-title": "ዘመናዊ ውበት እና አስደናቂ ስነ-ህንጻ",
-                "hero-desc": "የምልክት ስነ-ህንጻ ንድፍ ያለውን ባለብዙ ፎቅ ህንጻችንን ይለማመዱ። ከቅንጦት ስዊቶች እስከ ዘመናዊ መገልገያዎች፣ የእርስዎ ፍጹም ቆይታ ከ 4,366 ETB ይጀምራል።",
-                "hero-btn-book": "ክፍል ይያዙ ከ 4,366 ETB",
-                "hero-btn-explore": "ሆቴሉን ይቃኙ",
-                "ov-tag": "አንደኛ ደረጃ መስተንግዶ",
-                "ov-title": "አስተማማኝ፣ ታላቅ እና ሁልጊዜ ተቀባይ",
-                "ov-desc": "ወደ እኛ ግቢ ከገቡበት ሰከንድ ጀምሮ ቤንማስ ሆቴል ከፍተኛ ጥራት ያለው አገልግሎት ይሰጣል። የእኛ የስነ-ህንጻ አቀማመጥ ንጹህ የጋራ ማረፊያዎችን ለስራ ተጓዦችም ሆነ ለመዝናኛ ለሚመጡ እንግዶች ከተዘጋጁ ጸጥ ያሉ ቦታዎች ጋር ያጣምራል።",
-                "ov-f1": "24/7 አስተማማኝ ዋና በር",
-                "ov-f2": "ፈጣን የቅበላ ጠረጴዛ",
-                "ov-f3": "ልዩ ላውንጅ ባር",
-                "ov-f4": "ፈጣን የዋይፋይ ቀጠና",
-                "img-gate-tag": "ታላቅ የፊት በር መግቢያ",
-                "img-gate-desc": "ከፍተኛ ጥበቃ የሚደረግለት እና በሚያምር ሁኔታ የሚተዳደር የፊት በር።",
-                "img-rec-tag": "24/7 የቅበላ አዳራሽ",
-                "img-rec-desc": "ሞቅ ያለ መስተንግዶ እና ፈጣን የቅበላ አገልግሎት።",
-                "img-bar-tag": "የሬስቶራንት ላውንጅ",
-                "img-bar-desc": "ለሚያድሱ መጠጦች እና ውይይቶች ምቹ ቦታ።",
-                "rm-tag": "የቅንጦት ማረፊያዎች",
-                "rm-title": "የእኛ ልዩ ስዊት ክፍሎች እና እይታዎች",
-                "rm-desc": "ለከፍተኛ ምቾት፣ ውብ የውስጥ ንድፍ እና አስደናቂ እይታዎች የተዘጋጁ ልዩ የክፍል አማራጮችን ያስሱ።",
-                "c1-space": "65 ካሬ ሜትር",
-                "c-king": "ባለ ትልቅ አልጋ",
-                "c1-title": "ኤግዚኪውቲቭ ስዊት ክፍሎች",
-                "c1-desc": "ለስራ ምቹ የሆኑ የስራ ቦታዎች እና ዘናጭ የቅንጦት ማረፊያ ፍጹም ጥምረት።",
-                "c2-space": "በረንዳ ያለው",
-                "c-view": "አስደናቂ እይታ",
-                "c2-title": "የማለዳ ፀሐይ እይታ ክፍሎች",
-                "c2-desc": "በሆቴላችን መስኮቶችና በግል በረንዳዎች በቀጥታ በሚታየው አስደናቂ የማለዳ ፀሐይ ብርሃን ተደስተው ይንቁ።",
-                "g-tag": "ተፈጥሮ እና ጸጥታ",
-                "g-title": "የእኛ ንጹህ አየር አትክልት እና የሐይቅ ዳርቻ መጠለያ",
-                "g-desc": "ለፍጹም ሰላም፣ ንጹህ አየር እና ወደር የለሽ የውሃ ዳርቻ መዝናናት ተብሎ በተዘጋጀ ለምለም አካባቢ ውስጥ ይረፉ።",
-                "g-sub": "የተፈጥሮ መዝናኛ ስፍራ",
-                "g-body": "ከተፈጥሮ ውሃ እይታዎች ጎን ለጎን የተዋሃዱ ሰፊ አረንጓዴ ቦታዎቻችን ባለ ሁለት ቀጠና የእፅዋት አቀማመጥን (B5.png እና B7.png) ይጠቀማሉ። በአበቦች በተከበቡ መንገዶች ውስጥ የማለዳ የእግር ጉዞ ያድርጉ ወይም ፀሐይ ስትጠልቅ በሐይቁ ነፋሻማ አየር ዘና ይበሉ።",
-                "g-f1": "ንጹህ አየር የሚያስገባ ክፍት የስነ-ህንጻ ንድፍ",
-                "g-f2": "လှပ የሐይቅ ዳርቻ መንገዶች እና መቀመጫዎች",
-                "g-f3": "ለማለዳ ማሰላሰል እና ፀጥታ ፍጹም ቦታ",
-                "din-tag": "የምግብ ጥበብ ውጤቶች",
-                "din-title": "ምርጥ እና ልዩ የምግብ ተሞክሮዎች",
-                "r-tag": "የምግብ አዳራሽ",
-                "r-title": "የእኛ ዋና ሬስቶራንት (B4 & B11)",
-                "r-desc": "ዋናው የኩሽና ክፍላችን በከፍተኛ የምግብ ባለሙያዎች የተዘጋጁ ምርጥ የቡፌ አይነቶችን እና ልዩ ምግቦችን ያቀርባል። ለቤተሰብ እና ለንግድ ተጓዦች በሚመች ውብ አዳራሽ ውስጥ ይመገቡ።",
-                "piz-title": "ልዩ እና ጣፋጭ ፒዛ",
-                "piz-desc": "በትኩስ ግብዓቶች፣ በኦርጋኒክ ቲማቲም እና በተመረጡ ስጋዎች ወይም አትክልቶች የተዘጋጀ የእጅ ጥበብ ፒዛን ይለማመዱ።",
-                "des-title": "ጣፋጭ የኬክ እና የጣፋጭ ምግቦች",
-                "des-desc": "በባለሙያ ኬክ ሰሪዎቻችን በተዘጋጁ ጣፋጭ ምግቦች የምግብ ጊዜዎን ያጠናቅቁ።",
-                "rev-tag": "የእንግዶች ምስክርነት",
-                "rev-title": "ከፍተኛ ምስጋና የተቸረው ምቾት",
-                "rev1-text": '"የሚያምር ባለብዙ ፎቅ ህንፃ ከአስተማማኝ ጥበቃ ጋር። የቅበላ መስተንግዶው እንከን የለሽ ነበር እና ክፍላችን ሙሉ በሙሉ የቅንጦት ነበር።"',
-                "rev1-author": "የተረጋገጠ የአገር ውስጥ እንግዳ",
-                "rev1-sub": "የ4-ኮከብ ሆቴል ገምጋሚ",
-                "rev2-text": '"የምግብ አዳራሹ ድንቅ ማህበራዊ ሁኔታን ይፈጥራል፣ እና ሬስቶራንቱ እስካሁን ካየኋቸው ንጹህ የኦርጋኒክ ፒዛ እና ምርጥ ምግቦችን ያቀርባል።"',
-                "rev2-author": "የተረጋገጠ የንግድ ተጓዥ",
-                "rev2-sub": "የጉግል የአካባቢ መሪ",
-                "ft-sub": "ቤንማስ ሆቴል · ከፍተኛ ጥራት ያለው የ4-ኮከብ ማረፊያ",
-                "ft-inq": "ጥያቄዎች እና ቀጥታ ቦታ ማስያዝ፡",
-                "ft-copy": "© 2026 ቤንማስ ሆቴል. መብቱ በህግ የተጠበቀ ነው።",
-                "ft-design": "በከፍተኛ ደረጃ የሆቴል ስነ-ህንጻ መስፈርቶች የተነደፈ።",
-                "chat-title": "ጥያቄ አለዎት? ሪሴፕሽን ያግኙ",
-                "chat-sub": "ለድጋፍ ለመደወል እዚህ ይጫኑ"
-            },
-            zh: {
-                title: "本马斯酒店 - 精英四星级奢华体验",
-                "nav-overview": "酒店概述",
-                "nav-rooms": "豪华套房",
-                "nav-garden": "湖畔花园",
-                "nav-dining": "餐厅与 pizza",
-                "nav-reviews": "宾客评价",
-                "btn-call": "电话: 091 834 0958",
-                "hero-tag": "欢迎体验至臻舒适",
-                "hero-title": "现代优雅 & 精湛建筑工艺",
-                "hero-desc": "体验我们现代化高层建筑的地标性醒目设计。从豪华套房到尖端设施，您的完美下榻之旅从 4,366 ETB 起。",
-                "hero-btn-book": "预订住宿 (4,366 ETB 起)",
-                "hero-btn-explore": "探索酒店",
-                "ov-tag": "一流的高端款待",
-                "ov-title": "安全、宏伟、宾至如归",
-                "ov-desc": "从您步入我们安全区域的那一秒起，本马斯酒店就为您提供毫不妥协的高标准服务。我们的建筑布局将高雅的公共休息室与专为商务旅客和度假游客量身定制的宁静精英空间完美结合。",
-                "ov-f1": "24/7 安全大门防护",
-                "ov-f2": "快捷接待登记前台",
-                "ov-f3": "精品酒廊酒吧",
-                "ov-f4": "高速 Wi-Fi 覆盖区",
-                "img-gate-tag": "宏伟前大门入口",
-                "img-gate-desc": "高度安全、管理完善的前门区域，确保您高枕无忧。",
-                "img-rec-tag": "24/7 接待大堂",
-                "img-rec-desc": "热情的款待与快速高效的入住协助。",
-                "img-bar-tag": "精品餐厅酒廊",
-                "img-bar-desc": "享用饮品与惬意闲聊的高雅社交场所。",
-                "rm-tag": "奢华下榻体验",
-                "rm-title": "我们的精品豪华套房与景观",
-                "rm-desc": "探索专为极致舒适、精致内饰和迷人景观量身定制的绝佳空间配置。",
-                "c1-space": "65 平方米空间",
-                "c-king": "特大床",
-                "c1-title": "行政豪华套房",
-                "c1-desc": "人体工程学商务办公空间与宁静舒适的奢华布局、高档床品的完美结合。",
-                "c2-space": "全景露台",
-                "c-view": "迷人美景",
-                "c2-title": "沐浴阳光景观房",
-                "c2-desc": "在充沛的自然采光中神清气爽地醒来，从房间窗户或独立阳台直接欣赏绝美微风与朝阳。",
-                "g-tag": "自然与宁静",
-                "g-title": "新鲜空气花园与湖畔圣地",
-                "g-desc": "远离喧嚣，步入专为极致安宁、清新空气和无与伦比的亲水放松而设计的绿意环境。",
-                "g-sub": "纯净植物休闲区",
-                "g-body": "我们广阔的绿色空间与自然水景完美融合，采用双区植物学布局（B5.png 和 B7.png）。您可以在鲜花簇拥的小径上晨跑，或在夕阳西下时倚着宁静的湖畔微风放松身心。",
-                "g-f1": "清新无污染的开放式空气建筑结构",
-                "g-f2": "优美的湖畔漫步小径与休闲座椅区",
-                "g-f3": "清晨冥想与静心的完美理想场所",
-                "din-tag": "烹饪杰作",
-                "din-title": "精湛的至臻美食体验",
-                "r-tag": "美食圣地",
-                "r-title": "我们的高端主餐厅 (B4 & B11)",
-                "r-desc": "我们的主厨房提供由顶级烹饪专家打造的精致自助餐和定制美食。在专为家庭、商务宴请及浪漫约会量身定制的高雅餐厅里享受卓越餐饮。",
-                "piz-title": "招牌手工意式披萨",
-                "piz-desc": "体验现点现烤的手工披萨，严选优质浓郁芝士、新鲜有机番茄底酱以及本地新鲜肉类或蔬菜配料。",
-                "des-title": "手工精致高级甜点",
-                "des-desc": "由我们专业的糕点师打造的甜点杰作，为您的美食之旅画上完美的句号。",
-                "rev-tag": "宾客点赞",
-                "rev-title": "备受赞誉的舒适体验",
-                "rev1-text": '“精美的高层建筑，具有极其安全的出入管理。前台办理入住顺畅无阻，我们的精品套房感觉完全是皇家级享受。”',
-                "rev1-author": "认证本地宾客",
-                "rev1-sub": "四星级酒店评论家",
-                "rev2-text": '“餐厅提供了极佳的社交氛围，这里的招牌手工披萨与精致甜品是我在奢华酒店中吃过最用心的。”',
-                "rev2-author": "认证商务旅客",
-                "rev2-sub": "谷歌本地向导",
-                "ft-sub": "贝恩马斯酒店 · 高端四星级豪华住宿",
-                "ft-inq": "咨询与直订电话：",
-                "ft-copy": "© 2026 本马斯酒店。保留所有权利。",
-                "ft-design": "结合高端多物业建筑基准设计。",
-                "chat-title": "有疑问？联系前台",
-                "chat-sub": "点击拨打客服电话"
-            }
-        };
-
-        function setLanguage(lang) {
-            // Update page title
-            document.getElementById('web-title').innerText = translations[lang]['title'];
-            
-            // Loop and translate all elements with data-translate attribute
-            document.querySelectorAll('[data-translate]').forEach(el => {
-                const key = el.getAttribute('data-translate');
-                if (translations[lang][key]) {
-                    el.innerText = translations[lang][key];
-                }
-            });
-
-            // Handle individual specific hardcoded ones with variable text strings (like copyright statement layout)
-            if (lang === 'am') {
-                document.getElementById('ft-copy').innerHTML = "© 2026 ቤንማስ ሆቴል. መብቱ በህግ የተጠበቀ ነው።";
-            } else if (lang === 'zh') {
-                document.getElementById('ft-copy').innerHTML = "© 2026 本马斯酒店。保留所有权利。";
-            } else {
-                document.getElementById('ft-copy').innerHTML = "&copy; 2026 Benmas Hotel. All rights reserved.";
-            }
-
-            // Update visible pill navigation style highlighting
-            const langs = ['en', 'am', 'zh'];
-            langs.forEach(l => {
-                const btn = document.getElementById(`lang-${l}`);
-                if (l === lang) {
-                    btn.className = "text-amber-400 font-bold transition-colors cursor-pointer focus:outline-none";
-                } else {
-                    btn.className = "text-white/60 hover:text-white transition-colors cursor-pointer focus:outline-none";
-                }
-            });
-        }
-    </script>
-
 </body>
 </html>
-
